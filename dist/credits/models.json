@@ -1,0 +1,1634 @@
+{
+ "giraffe": {
+  "uid": "7c91bd719e594fcc930f3646db843265",
+  "title": "Giraffe",
+  "author": "SDPM Esare",
+  "profile": "https://sketchfab.com/sdpm",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "giraffe2": {
+  "uid": "fbc2566f648d46a8b28624c9cf9fb218",
+  "title": "Giraffe",
+  "author": "tim.a.schmitz",
+  "profile": "https://sketchfab.com/tim.a.schmitz",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "zebra": {
+  "uid": "60c2a1b0a3004c979fdb1ed1152ac018",
+  "title": "Zebra",
+  "author": "hendrikReyneke",
+  "profile": "https://sketchfab.com/hendrikReyneke",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "rhino": {
+  "uid": "65e9105d24314887bf8dafb06d3401d0",
+  "title": "White Rhinoceros",
+  "author": "SDPM Esare",
+  "profile": "https://sketchfab.com/sdpm",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "gazelle": {
+  "uid": "4afbf4bd95764e32b8a29168cb2549da",
+  "title": "Gazelle",
+  "author": "hendrikReyneke",
+  "profile": "https://sketchfab.com/hendrikReyneke",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "buffalo": {
+  "uid": "14d376df3070448ba82e423c2392057b",
+  "title": "Buffalo",
+  "author": "hendrikReyneke",
+  "profile": "https://sketchfab.com/hendrikReyneke",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "hog": {
+  "uid": "77208f9196744bee8c2326ff3217c55c",
+  "title": "Warthog",
+  "author": "hendrikReyneke",
+  "profile": "https://sketchfab.com/hendrikReyneke",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "eleaf": {
+  "uid": "a8e7e10f005f4baab0a2f5079d759fcd",
+  "title": "Elephant Animation Idle",
+  "author": "GremorySaiyan",
+  "profile": "https://sketchfab.com/GremorySaiyan",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "calf": {
+  "uid": "76b7b9ca4d2a46d696a4ca257f722fa3",
+  "title": "Baby- Elephant",
+  "author": "hendrikReyneke",
+  "profile": "https://sketchfab.com/hendrikReyneke",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "hippo": {
+  "uid": "1ff82abde44e47db9b1bb298825e5a55",
+  "title": "Hippo",
+  "author": "hendrikReyneke",
+  "profile": "https://sketchfab.com/hendrikReyneke",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "hippo2": {
+  "uid": "9090d29e8c5c49ea963c91faec699482",
+  "title": "Hippopotamus",
+  "author": "SDPM Esare",
+  "profile": "https://sketchfab.com/sdpm",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "flamingo": {
+  "uid": "b363f8f4f7394ddb9d5b3a337f2f7fc7",
+  "title": "Flamingo",
+  "author": "muppe5",
+  "profile": "https://sketchfab.com/muppe5",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "lion": {
+  "uid": "48fc306182ea411a92eb10ceb32a7ca9",
+  "title": "Lion",
+  "author": "hendrikReyneke",
+  "profile": "https://sketchfab.com/hendrikReyneke",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "lioness": {
+  "uid": "67574bbf86f64b83a16399798ceb3b23",
+  "title": "Lioness",
+  "author": "hendrikReyneke",
+  "profile": "https://sketchfab.com/hendrikReyneke",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "leopard": {
+  "uid": "0aa47cb5f29647c3964480ec9216468a",
+  "title": "Leopard",
+  "author": "hendrikReyneke",
+  "profile": "https://sketchfab.com/hendrikReyneke",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "tiger": {
+  "uid": "31a8aaef0f604c84bdb08f9e687c86be",
+  "title": "tiger",
+  "author": "CyberDriger83",
+  "profile": "https://sketchfab.com/CyberDriger83",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "hyena": {
+  "uid": "f74b47c36a10443388905407958db591",
+  "title": "Hyena",
+  "author": "hendrikReyneke",
+  "profile": "https://sketchfab.com/hendrikReyneke",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "sloth": {
+  "uid": "783d7af55a334608996b127461c5f825",
+  "title": "Sloth",
+  "author": "SDPM Esare",
+  "profile": "https://sketchfab.com/sdpm",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "ape": {
+  "uid": "f4807cff90194ef5a17107cdf8a30641",
+  "title": "Ape",
+  "author": "SDPM Esare",
+  "profile": "https://sketchfab.com/sdpm",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "redpanda": {
+  "uid": "81007af39d6c4150b88f2abf4cc32a33",
+  "title": "Red Panda",
+  "author": "Paleo Modelist",
+  "profile": "https://sketchfab.com/victory_",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "wolf": {
+  "uid": "1de9441cb0744c0d8459ce957b8d0a57",
+  "title": "Italian White Wolf",
+  "author": "SDPM Esare",
+  "profile": "https://sketchfab.com/sdpm",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "brown": {
+  "uid": "da9b588f7a7346519f391c3eb9532226",
+  "title": "Bear",
+  "author": "SDPM Esare",
+  "profile": "https://sketchfab.com/sdpm",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "macaw": {
+  "uid": "0680623e5d4d432fa1732446e609fb8d",
+  "title": "Realistic Parrot",
+  "author": "fudailshajahan",
+  "profile": "https://sketchfab.com/fudailshajahan",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "toucan": {
+  "uid": "eb77223ebfd946e69fb58ffe9ad32adf",
+  "title": "Toucan Bird",
+  "author": "sevketkabatas",
+  "profile": "https://sketchfab.com/sevketkabatas6153",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "komodo": {
+  "uid": "fd320d76108d4cf2a87c863fae9454bd",
+  "title": "Komodo Dragon",
+  "author": "SDPM Esare",
+  "profile": "https://sketchfab.com/sdpm",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "tortoise": {
+  "uid": "031b140380654dedb3b18e7cdd8c190c",
+  "title": "Tortoise - turtle",
+  "author": "Daniel Zuleta Art",
+  "profile": "https://sketchfab.com/dalez92",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "cobra": {
+  "uid": "6bf867e41adb42f68cc4abafe71f57f0",
+  "title": "Black necked spitting cobra",
+  "author": "deslancer",
+  "profile": "https://sketchfab.com/deslancer",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "chameleon": {
+  "uid": "3877371976754df68d2b93a181bd4893",
+  "title": "Chameleon",
+  "author": "Trouvaille",
+  "profile": "https://sketchfab.com/dashdu",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "dragonfly": {
+  "uid": "3cbbe9177ae24f1a8ca953ca7eb8bb86",
+  "title": "Dragonfly",
+  "author": "7SkyArtist",
+  "profile": "https://sketchfab.com/7SkyArtist",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "bee": {
+  "uid": "7225eb1c47fa4affbc04a0372c9edf3b",
+  "title": "Drone bee/Truteń pszczoły",
+  "author": "Grodzka Gate - NN Theatre Centre",
+  "profile": "https://sketchfab.com/Brama_Grodzka",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "spider": {
+  "uid": "6890f5b34af947f4b416a23cbd4e56c0",
+  "title": "Tarantula",
+  "author": "Alexander.Treiner",
+  "profile": "https://sketchfab.com/Alexander.Treiner",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "scorpion": {
+  "uid": "4c0fd62d33ab4d2592ee0a1d985a480d",
+  "title": "Scorpion",
+  "author": "anthonyvanoo",
+  "profile": "https://sketchfab.com/anthonyvanoo",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "monarch": {
+  "uid": "ed0a10f2aa4b41bb9b7a1bcb82cb369b",
+  "title": "Monarch Butterfly",
+  "author": "dudecon",
+  "profile": "https://sketchfab.com/dudecon",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "ladybug": {
+  "uid": "9b46e54611c543f3aeeacd2580994c34",
+  "title": "Ladybird",
+  "author": "Ginny Sutton",
+  "profile": "https://sketchfab.com/suttonj94",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "orca": {
+  "uid": "c6f4af0bc9b44f8d801878b4c2e40d32",
+  "title": "Orca",
+  "author": "Chicy3",
+  "profile": "https://sketchfab.com/Chicy3",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "bluewhale": {
+  "uid": "d24d19021c724c3a9134eebcb76b0e0f",
+  "title": "Blue Whale - Textured",
+  "author": "Bohdan Lvov",
+  "profile": "https://sketchfab.com/ostapblendercg",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "dolphin": {
+  "uid": "2ec20f15b08c4c2fb16e4df5d837b893",
+  "title": "Model 61A - Bottlenose Dolphin",
+  "author": "DigitalLife3D",
+  "profile": "https://sketchfab.com/DigitalLife3D",
+  "license": "CC BY-NC 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+ },
+ "greatwhite": {
+  "uid": "297ed35c6a5f43749b0ae189d991a3f1",
+  "title": "Animated Swimming Great White Shark Loop",
+  "author": "LasquetiSpice",
+  "profile": "https://sketchfab.com/LasquetiSpice",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "whaleshark": {
+  "uid": "f9a2d0397d79403b82c57a2df59732d5",
+  "title": "Whale Shark 3D Model.zip",
+  "author": "CanYuTsai",
+  "profile": "https://sketchfab.com/canyutsai1",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "reefshark": {
+  "uid": "a52bb96c5a0c4157b49982471f8902b0",
+  "title": "Blacktip Reef Shark",
+  "author": "Lais.Marques",
+  "profile": "https://sketchfab.com/Lais.Marques",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "turtle": {
+  "uid": "c90a930f8b2a4cc8bc516742a0df01d9",
+  "title": "Model 72B - Juvenile Green Sea Turtle",
+  "author": "DigitalLife3D",
+  "profile": "https://sketchfab.com/DigitalLife3D",
+  "license": "CC BY-NC 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+ },
+ "tang": {
+  "uid": "255411336e384ca18ad1a4b950558038",
+  "title": "Tropical Fish",
+  "author": "House Doctor",
+  "profile": "https://sketchfab.com/chin4grci4",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "neon": {
+  "uid": "2fabf5db754746b7b81ebfa0bbe99161",
+  "title": "Paracheirodon Innesi _ Tetra Neon",
+  "author": "BlueMesh",
+  "profile": "https://sketchfab.com/BlueMesh",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "koi": {
+  "uid": "3e1b80c3653f43349252aab3b4fb1d86",
+  "title": "Koi Fish",
+  "author": "SDPM Esare",
+  "profile": "https://sketchfab.com/sdpm",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "kingcrab": {
+  "uid": "ba482cf822e84d11950924b79ea8ed5b",
+  "title": "King Crab",
+  "author": "Auckland Museum",
+  "profile": "https://sketchfab.com/aucklandmuseum",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "seahorse": {
+  "uid": "2651aa6a55944f34abdd12f29dcf99a2",
+  "title": "Seahorse",
+  "author": "Rigsters",
+  "profile": "https://sketchfab.com/rigsters",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "afpeng": {
+  "uid": "b10454cd501d4d7187842f471de153b7",
+  "title": "Black-footed Penguin",
+  "author": "Innovation Studio",
+  "profile": "https://sketchfab.com/cmp_innovation_studio",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "emperor": {
+  "uid": "c698d3e3f4564103a7bbf1ce4b9fdf3e",
+  "title": "Пингвин императорский | Emperor penguin",
+  "author": "darwinmuseum.ru",
+  "profile": "https://sketchfab.com/darwinmuseum.ru",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "polar": {
+  "uid": "401e5a7e5ad04f498cbfe1b7054d83ec",
+  "title": "Polar Bear",
+  "author": "cedes",
+  "profile": "https://sketchfab.com/cedes",
+  "license": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ },
+ "eagle": {
+  "uid": "ae252eac5e2e4299be268aa0b320cd8a",
+  "title": "American Bald Eagle",
+  "author": "OscarWW",
+  "profile": "https://sketchfab.com/OscarWW",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "otter": {
+  "uid": "e4a9fb32d2de4a04a765a5e52a553cde",
+  "title": "Otter",
+  "author": "SDPM Esare",
+  "profile": "https://sketchfab.com/sdpm",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "moose": {
+  "uid": "f54b5a7b10a1485bb7ac658f4cec077d",
+  "title": "лось moose",
+  "author": "Paleo Modelist",
+  "profile": "https://sketchfab.com/victory_",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "dromedary": {
+  "uid": "3a62c9769cf84eef82560b64f87f829a",
+  "title": "Dromader",
+  "author": "hendrikReyneke",
+  "profile": "https://sketchfab.com/hendrikReyneke",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "cheetah": {
+  "uid": "b36caff5df6148c191629c02e6fe36eb",
+  "title": "Cheetah",
+  "author": "hendrikReyneke",
+  "profile": "https://sketchfab.com/hendrikReyneke",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "wildebeest": {
+  "uid": "f01175538f7b4ffe8e2648d772e94c5c",
+  "title": "Wildebeest",
+  "author": "hendrikReyneke",
+  "profile": "https://sketchfab.com/hendrikReyneke",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "gorilla": {
+  "uid": "d8df49f051224c1880d061bca05f7ff4",
+  "title": "Gorilla",
+  "author": "hendrikReyneke",
+  "profile": "https://sketchfab.com/hendrikReyneke",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "female": {
+  "uid": "e66bbf01dbd14d15999296d8355f985f",
+  "title": "Female- Elephant",
+  "author": "hendrikReyneke",
+  "profile": "https://sketchfab.com/hendrikReyneke",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "lunulata": {
+  "uid": "701f33ba0db84058900232bf7ee91fec",
+  "title": "CC0 ミノカサゴ 🐟 Luna Lionfish, Pterois lunulata",
+  "author": "ffish.asia / floraZia.com",
+  "profile": "https://sketchfab.com/ffishAsia-and-floraZia",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "littlepeng": {
+  "uid": "8a58020139cf43bc821bfdfa01e13208",
+  "title": "Little Blue Penguin / Kororā",
+  "author": "Auckland Museum",
+  "profile": "https://sketchfab.com/aucklandmuseum",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "ghowl": {
+  "uid": "6e64e602bc7447afacdf63669128f367",
+  "title": "Great Horned Owl",
+  "author": "Innovation Studio",
+  "profile": "https://sketchfab.com/cmp_innovation_studio",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "bison": {
+  "uid": "3c1734c020cc47fa90166a15ce585430",
+  "title": "БИЗОН BISON",
+  "author": "victory_mirosya",
+  "profile": "https://sketchfab.com/victory_mirosya",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "greathead": {
+  "uid": "77d52f2b0e084fe7bcefbc86b920f080",
+  "title": "Model 73A - Great Hammerhead Shark",
+  "author": "DigitalLife3D",
+  "profile": "https://sketchfab.com/DigitalLife3D",
+  "license": "CC BY-NC 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+ },
+ "butterflyfish": {
+  "uid": "f96d04dc6ccb4fe4861622ea24fae361",
+  "title": "Copperband Butterflyfish",
+  "author": "Dsanchez13",
+  "profile": "https://sketchfab.com/Dsanchez13",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "coralstone": {
+  "uid": "0e9aa3ac05034dba8ebd3d0b8f24357a",
+  "title": "Brain Coral - Platygyra daedalea",
+  "author": "jordanmakesmaps",
+  "profile": "https://sketchfab.com/jordanmakesmaps",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "coralshelf": {
+  "uid": "52202eac97e341b68ce3bb0933bc59fd",
+  "title": "Lettuce coral / Agaricia agaricites",
+  "author": "Patric Lengacher",
+  "profile": "https://sketchfab.com/patric_ocean",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "croc": {
+  "uid": "2b7c0624091a4e7793e7b4748a61795c",
+  "title": "Crocodile",
+  "author": "rafaelrafi",
+  "profile": "https://sketchfab.com/rafaelrafi",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "rightwhale": {
+  "uid": "3bddfdfafc6c43758df9b94bc9e0fe9e",
+  "title": "Model 55A - Southern Right Whale",
+  "author": "DigitalLife3D",
+  "profile": "https://sketchfab.com/DigitalLife3D",
+  "license": "CC BY-NC 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+ },
+ "manta": {
+  "uid": "7dfe925693d24f7395ea8166c3de042c",
+  "title": "Model 84A - Manta Ray Feeding",
+  "author": "DigitalLife3D",
+  "profile": "https://sketchfab.com/DigitalLife3D",
+  "license": "CC BY-NC 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+ },
+ "chick": {
+  "uid": "810c966e8e704e848e5e2d6e78ec5783",
+  "title": "penguin walk",
+  "author": "a855469",
+  "profile": "https://sketchfab.com/a855469",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "mako": {
+  "uid": "d5727703d975454893724ea58d195ddf",
+  "title": "Model 62A - Shortfin Mako Shark",
+  "author": "DigitalLife3D",
+  "profile": "https://sketchfab.com/DigitalLife3D",
+  "license": "CC BY-NC 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+ },
+ "owl": {
+  "uid": "e63aacf6b63a41f6bf9b302aad460835",
+  "title": "Snowy Owl",
+  "author": "Innovation Studio",
+  "profile": "https://sketchfab.com/cmp_innovation_studio",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "leopardrest": {
+  "uid": "b43c4976643942688d2ed35a9c9a9c1b",
+  "title": "Leopard001-idle02",
+  "author": "opiats",
+  "profile": "https://sketchfab.com/opiats",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "jaguar": {
+  "uid": "91c61c329d2a4668816f81f08dfcd492",
+  "title": "jaguar",
+  "author": "Ear.Rodriguez",
+  "profile": "https://sketchfab.com/Ear.Rodriguez",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "gar": {
+  "uid": "1b305ba0c8ef4c46b044e744b88c25d1",
+  "title": "Model 65A - Longnose Gar",
+  "author": "DigitalLife3D",
+  "profile": "https://sketchfab.com/DigitalLife3D",
+  "license": "CC BY-NC 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+ },
+ "lemur": {
+  "uid": "08306520d01d4f41aaf5537067e525b0",
+  "title": "Lemur",
+  "author": "Fundacja Collect",
+  "profile": "https://sketchfab.com/wirtualnemuzeawroclawia",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "capybara": {
+  "uid": "56845a31b9ec41f6b4124b9a7ecb64b8",
+  "title": "Capybara",
+  "author": "artoire",
+  "profile": "https://sketchfab.com/artoire",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "fox": {
+  "uid": "4e37c303f8a241aaa2511bd9f3019273",
+  "title": "Fox",
+  "author": "Alexei Ostapenko",
+  "profile": "https://sketchfab.com/alexanders823",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "mantis": {
+  "uid": "ec088115ec8746d79c41f2db69665f15",
+  "title": "Praying Mantis",
+  "author": "VirReal4",
+  "profile": "https://sketchfab.com/VirReal4",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "clown": {
+  "uid": "1732838d86b24b6a841807a6b8703565",
+  "title": "Oxidane - Clownfish",
+  "author": "JayNme",
+  "profile": "https://sketchfab.com/JayNmeGaming",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "bass": {
+  "uid": "e60c457636b640629747c19feac4906c",
+  "title": "Model 67A - Largemouth Bass",
+  "author": "DigitalLife3D",
+  "profile": "https://sketchfab.com/DigitalLife3D",
+  "license": "CC BY-NC 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+ },
+ "bluegill": {
+  "uid": "3f4665f558fc4bcab1b460e5f33666d3",
+  "title": "Model 70A - Bluegill",
+  "author": "DigitalLife3D",
+  "profile": "https://sketchfab.com/DigitalLife3D",
+  "license": "CC BY-NC 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+ },
+ "eel": {
+  "uid": "222b6b95698a438da7562d44766376c3",
+  "title": "Model 71A - American Eel",
+  "author": "DigitalLife3D",
+  "profile": "https://sketchfab.com/DigitalLife3D",
+  "license": "CC BY-NC 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+ },
+ "coralbranch": {
+  "uid": "56651863b1a34eaa9f9255716ca7a2df",
+  "title": "Pavona Coral",
+  "author": "CaptainObvious",
+  "profile": "https://sketchfab.com/CaptainObvious",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "cub": {
+  "uid": "3a97e7bf7c8e4717908c0bb764618de6",
+  "title": "Baby- Lion",
+  "author": "hendrikReyneke",
+  "profile": "https://sketchfab.com/hendrikReyneke",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "dc": {
+  "uid": "28c320e0f5ed4738a37bfeff473769cf",
+  "title": "Baby- Dromader",
+  "author": "hendrikReyneke",
+  "profile": "https://sketchfab.com/hendrikReyneke",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "wolfrest": {
+  "uid": "79bd16a8c36a45c78ccd13b84b7ca99c",
+  "title": "wolf animated",
+  "author": "Paleo Modelist",
+  "profile": "https://sketchfab.com/victory_",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "macaque": {
+  "uid": "50e4b1da03494429b1265fc095f2c530",
+  "title": "Realsitic Monkey",
+  "author": "TdoubleU8",
+  "profile": "https://sketchfab.com/TdoubleU8",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "limulus": {
+  "uid": "83d671d2c26b4cdaa25177e305386ab3",
+  "title": "Atlantic horseshoe crab",
+  "author": "RISD Nature Lab",
+  "profile": "https://sketchfab.com/RISDNaturelab",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "tokay": {
+  "uid": "27231576e5d44349891dd5e7d43056a9",
+  "title": "Model 40A - Tokay Gecko \"Big Mama\"",
+  "author": "DigitalLife3D",
+  "profile": "https://sketchfab.com/DigitalLife3D",
+  "license": "CC BY-NC 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+ },
+ "beetle": {
+  "uid": "05d5d69295644b9eadd4cd8a7ac5adca",
+  "title": "European stag beetle",
+  "author": "Virtual Museums of Małopolska",
+  "profile": "https://sketchfab.com/WirtualneMuzeaMalopolski",
+  "license": "CC0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "painted": {
+  "uid": "154214dec4c14e959e975aa8d17b1578",
+  "title": "Model 64A - Eastern Painted Turtle",
+  "author": "DigitalLife3D",
+  "profile": "https://sketchfab.com/DigitalLife3D",
+  "license": "CC BY-NC 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+ },
+ "striper": {
+  "uid": "35be3af9a7c4441c98109e5562d36c09",
+  "title": "Model 69A - Striped Bass",
+  "author": "DigitalLife3D",
+  "profile": "https://sketchfab.com/DigitalLife3D",
+  "license": "CC BY-NC 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+ },
+ "porpoise": {
+  "uid": "eb02e57f17d741329a66844a3a8d2094",
+  "title": "Model 75A - Harbor Porpoise",
+  "author": "DigitalLife3D",
+  "profile": "https://sketchfab.com/DigitalLife3D",
+  "license": "CC BY-NC 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+ },
+ "blacktip": {
+  "uid": "3bdfcf9c47134d4b9dc9888963622be9",
+  "title": "Model 9A - Blacktip Shark",
+  "author": "DigitalLife3D",
+  "profile": "https://sketchfab.com/DigitalLife3D",
+  "license": "CC BY-NC 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+ },
+ "flying": {
+  "uid": "aa155baa4fe641579bb88e8d07b871a4",
+  "title": "Model 57A - Flying Gecko",
+  "author": "DigitalLife3D",
+  "profile": "https://sketchfab.com/DigitalLife3D",
+  "license": "CC BY-NC 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+ },
+ "poison": {
+  "uid": "ab1f6c3c5229421d83b3e68443d566c9",
+  "title": "Model 19 - Black-legged Poison Frog",
+  "author": "DigitalLife3D",
+  "profile": "https://sketchfab.com/DigitalLife3D",
+  "license": "CC BY-NC 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+ },
+ "tigerfrog": {
+  "uid": "39174ba1b94145f58d3b2119aa5edbc5",
+  "title": "Model 15 - Tiger-striped Monkey Frog Green Phase",
+  "author": "DigitalLife3D",
+  "profile": "https://sketchfab.com/DigitalLife3D",
+  "license": "CC BY-NC 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+ },
+ "roach": {
+  "uid": "215eca3e241842239abfba02311f2a9c",
+  "title": "Model 14 - Madagascar hissing cockroach",
+  "author": "DigitalLife3D",
+  "profile": "https://sketchfab.com/DigitalLife3D",
+  "license": "CC BY-NC 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+ },
+ "pumpkinseed": {
+  "uid": "e8cbd8d90e47463b831ceed70bc146cb",
+  "title": "Model 38A - Pumpkinseed Sunfish",
+  "author": "DigitalLife3D",
+  "profile": "https://sketchfab.com/DigitalLife3D",
+  "license": "CC BY-NC 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+ },
+ "agama": {
+  "uid": "22f56f22ae564cdc8ef0242c7b08456b",
+  "title": "Model 59A - Sling tailed Agama",
+  "author": "DigitalLife3D",
+  "profile": "https://sketchfab.com/DigitalLife3D",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "golden": {
+  "uid": "bca455468245401fbfe686e57a2c214e",
+  "title": "Model 20 - Panamanian Golden Frog",
+  "author": "DigitalLife3D",
+  "profile": "https://sketchfab.com/DigitalLife3D",
+  "license": "CC BY-NC 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+ },
+ "narwhal": {
+  "uid": "38c3d6a171f14186a1c482c7030fb178",
+  "title": "Narwhal or narwhale (Monodon monoceros)",
+  "author": "Cosmic_dust",
+  "profile": "https://sketchfab.com/Cosmic_dust",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "leatherback": {
+  "uid": "820022879ce84a8fab0b95994fd2e6c7",
+  "title": "Model 72A - Juvenile Leatherback Sea Turtle",
+  "author": "DigitalLife3D",
+  "profile": "https://sketchfab.com/DigitalLife3D",
+  "license": "CC BY-NC 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+ },
+ "flatback": {
+  "uid": "442372b7f02b4730882d41d959726156",
+  "title": "Model 53A - Flatback sea turtle",
+  "author": "DigitalLife3D",
+  "profile": "https://sketchfab.com/DigitalLife3D",
+  "license": "CC BY-NC 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+ },
+ "sturgeon": {
+  "uid": "ffeabdae926d4cf798cd82da55ebd222",
+  "title": "Model 66A - Atlantic Sturgeon",
+  "author": "DigitalLife3D",
+  "profile": "https://sketchfab.com/DigitalLife3D",
+  "license": "CC BY-NC 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+ },
+ "seal": {
+  "uid": "04d3a4f854be4042b2c346a12a3311e5",
+  "title": "seal Непра",
+  "author": "scool_dinara",
+  "profile": "https://sketchfab.com/scool_dinara",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "kangaroo": {
+  "uid": "b9c8518e06804043b4479eb3e73894f1",
+  "title": "Kangaroo animation",
+  "author": "dinomaster",
+  "profile": "https://sketchfab.com/dinomaster",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "wombat": {
+  "uid": "66aa6bd3946f412e9f089d6bafde57e3",
+  "title": "NEW WOMBAT RIG12 Nolights",
+  "author": "zandos",
+  "profile": "https://sketchfab.com/zandos",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "quoll": {
+  "uid": "7808ad1c00a848b8b684505056acaa53",
+  "title": "quoll_FINAL_rig_ANIMATING23-EDITS2_PROPORTIONS12",
+  "author": "zandos",
+  "profile": "https://sketchfab.com/zandos",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "tasmanian": {
+  "uid": "809f03873c234a8ea3e71ae87b612f4e",
+  "title": "Tasmanian Devil quick sculpt",
+  "author": "cherishloveart",
+  "profile": "https://sketchfab.com/cherishloveart",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "cassowary": {
+  "uid": "cd8bbc8a28bc4c9da6db22327c933a38",
+  "title": "Cassowary",
+  "author": "Michael Mason",
+  "profile": "https://sketchfab.com/n9954309",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "emu": {
+  "uid": "2870bcd0f5414976a7c31b01d95ff8d0",
+  "title": "Emu animation",
+  "author": "dinomaster",
+  "profile": "https://sketchfab.com/dinomaster",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "kookaburra": {
+  "uid": "687a323e98e94d109464bf50257436ec",
+  "title": "Kookaburra",
+  "author": "nachibori",
+  "profile": "https://sketchfab.com/nachibori",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "cockatoo": {
+  "uid": "18fca4e421094c789c63cd78565e38b6",
+  "title": "Sulphur-Crested Cockatoo",
+  "author": "AlexGiardiniere",
+  "profile": "https://sketchfab.com/AlexGiardiniere",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "panda": {
+  "uid": "76ce633705f04272b30823c428952a6d",
+  "title": "Giant Panda",
+  "author": "GentryHS EAST",
+  "profile": "https://sketchfab.com/gentryhsEAST",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "yak": {
+  "uid": "e934289ff642438cadf859a91618d4b3",
+  "title": "yak",
+  "author": "dinomaster",
+  "profile": "https://sketchfab.com/dinomaster",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "asian": {
+  "uid": "4745c4a7b42c467c91851c17de3c8fbe",
+  "title": "Asian Female Elephant",
+  "author": "BlueMesh",
+  "profile": "https://sketchfab.com/VapTor",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "peacock": {
+  "uid": "77ebfe2aa4084e239bebb760bc848363",
+  "title": "Peacock",
+  "author": "César Vonc",
+  "profile": "https://sketchfab.com/cesarvonc",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "roller": {
+  "uid": "61266984d15947de906004fc207f8c5f",
+  "title": "European roller",
+  "author": "Virtual Museums of Małopolska",
+  "profile": "https://sketchfab.com/WirtualneMuzeaMalopolski",
+  "license": "CC0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "kingfisher": {
+  "uid": "eb654151f2d54b3a89169af96da09f89",
+  "title": "White-throated Kingfisher",
+  "author": "RISD Nature Lab",
+  "profile": "https://sketchfab.com/RISDNaturelab",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "ostrich": {
+  "uid": "c4c36da309374d88afe4a751b78d02f7",
+  "title": "Ostrich Less LP",
+  "author": "juansalasheredia",
+  "profile": "https://sketchfab.com/juansalasheredia",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "meerkat": {
+  "uid": "819355438c7f45999794ca1e7e230c9b",
+  "title": "Romy Weber Meerkat Animation",
+  "author": "romy.weber",
+  "profile": "https://sketchfab.com/romy_weber",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "deer": {
+  "uid": "0523afd3e60c42119a726fc6c52eedbc",
+  "title": "deer",
+  "author": "dinomaster",
+  "profile": "https://sketchfab.com/dinomaster",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "raccoon": {
+  "uid": "0b2add1205d54ae2a277d5949382d22f",
+  "title": "Raccoon animation",
+  "author": "dinomaster",
+  "profile": "https://sketchfab.com/dinomaster",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "badger": {
+  "uid": "687667d848954107b4302ef0393f82c2",
+  "title": "American Badger",
+  "author": "Innovation Studio",
+  "profile": "https://sketchfab.com/cmp_innovation_studio",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "bobcat": {
+  "uid": "c478395f3d5f4effa62224aadf2bb89c",
+  "title": "Bobcat",
+  "author": "Innovation Studio",
+  "profile": "https://sketchfab.com/cmp_innovation_studio",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "armadillo": {
+  "uid": "c1b0a5f8161f44f2bc985904a24dac77",
+  "title": "armadillo",
+  "author": "dinomaster",
+  "profile": "https://sketchfab.com/dinomaster",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "hare": {
+  "uid": "48caf8a64509421b9d8845e8b95bdac1",
+  "title": "Arctic Hare",
+  "author": "Innovation Studio",
+  "profile": "https://sketchfab.com/cmp_innovation_studio",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "squirrel": {
+  "uid": "871a80f891c44ccebf1697d34a24c9db",
+  "title": "Eastern Gray Squirrel",
+  "author": "Innovation Studio",
+  "profile": "https://sketchfab.com/cmp_innovation_studio",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "woodpecker": {
+  "uid": "4474051b2496481fa9e59d89531f3cbc",
+  "title": "Pileated Woodpecker",
+  "author": "Innovation Studio",
+  "profile": "https://sketchfab.com/cmp_innovation_studio",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "turkeyvulture": {
+  "uid": "4005811722a54afaba3d0c29d58b657d",
+  "title": "Turkey Vulture",
+  "author": "Innovation Studio",
+  "profile": "https://sketchfab.com/cmp_innovation_studio",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "goose": {
+  "uid": "50f4ace96846465f85f2e9a9f5c84453",
+  "title": "Canada Goose",
+  "author": "Innovation Studio",
+  "profile": "https://sketchfab.com/cmp_innovation_studio",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "redhead": {
+  "uid": "14f196c232d14b4d819c9377463169ff",
+  "title": "Redhead Duck",
+  "author": "Innovation Studio",
+  "profile": "https://sketchfab.com/cmp_innovation_studio",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "shelduck": {
+  "uid": "7ab7629b3dc4467e9c3bd4e4f722f635",
+  "title": "Пеганка | Common shelduck",
+  "author": "darwinmuseum.ru",
+  "profile": "https://sketchfab.com/darwinmuseum.ru",
+  "license": "CC0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "tundraswan": {
+  "uid": "b856c4f123694de3814645223fa3147a",
+  "title": "Малый лебедь | Small swan",
+  "author": "darwinmuseum.ru",
+  "profile": "https://sketchfab.com/darwinmuseum.ru",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "alligator": {
+  "uid": "d80372b71bc74dd9af6a0865ccb9091f",
+  "title": "Alligator animation",
+  "author": "dinomaster",
+  "profile": "https://sketchfab.com/dinomaster",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "shoveler": {
+  "uid": "9dc987a5ecc0472cae1893f1cde48d6a",
+  "title": "Northern Shoveler",
+  "author": "Innovation Studio",
+  "profile": "https://sketchfab.com/cmp_innovation_studio",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "ferret": {
+  "uid": "a5c717c20b08461aa1d9ce462f3e019e",
+  "title": "Ferret",
+  "author": "SDPM Esare",
+  "profile": "https://sketchfab.com/sdpm",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "rabbit": {
+  "uid": "fd5f6c287ea44e9ebc90928ce975b4a4",
+  "title": "rabbit",
+  "author": "dinomaster",
+  "profile": "https://sketchfab.com/dinomaster",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "sheep": {
+  "uid": "9b34b69dad8045639c68127a018cd4b5",
+  "title": "sheep",
+  "author": "dinomaster",
+  "profile": "https://sketchfab.com/dinomaster",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "donkey": {
+  "uid": "38570bfff3e04df2ac8663276455b958",
+  "title": "donkey",
+  "author": "dinomaster",
+  "profile": "https://sketchfab.com/dinomaster",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "goat": {
+  "uid": "6efcfd71eb54471da0ddeccc79336d80",
+  "title": "goat animation",
+  "author": "dinomaster",
+  "profile": "https://sketchfab.com/dinomaster",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "quail": {
+  "uid": "b9c236f619de477c93d53398d2e7c520",
+  "title": "Quail animation",
+  "author": "dinomaster",
+  "profile": "https://sketchfab.com/dinomaster",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "barnowl": {
+  "uid": "19c989a6681145bc999c332699eb852e",
+  "title": "Common Barn Owl",
+  "author": "Innovation Studio",
+  "profile": "https://sketchfab.com/cmp_innovation_studio",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "raven": {
+  "uid": "ec9c0ac738fd4495af334ea2092e8d89",
+  "title": "Common raven",
+  "author": "Virtual Museums of Małopolska",
+  "profile": "https://sketchfab.com/WirtualneMuzeaMalopolski",
+  "license": "CC0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "goldeneagle": {
+  "uid": "dd0552b1f93b441cbdd626a5b2abebbf",
+  "title": "Golden eagle",
+  "author": "Virtual Museums of Małopolska",
+  "profile": "https://sketchfab.com/WirtualneMuzeaMalopolski",
+  "license": "CC0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "dugong": {
+  "uid": "17bdf341fcc047888935f67a05dd2fea",
+  "title": "Dugong (Sea Cow)",
+  "author": "Ian Christopher",
+  "profile": "https://sketchfab.com/ianchrisjohn",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "kemp": {
+  "uid": "a0f6c4da88e644ac90c6f6a973ce11cc",
+  "title": "Model 51 - Kemps Ridley Sea Turtle (with ID)",
+  "author": "DigitalLife3D",
+  "profile": "https://sketchfab.com/DigitalLife3D",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "balloon": {
+  "uid": "6e73c83cf10f4c6f8189dff3b4936ff6",
+  "title": "ハリセンボン Long-spine Balloonfish, Diodon olocanthus",
+  "author": "ffish.asia / floraZia.com",
+  "profile": "https://sketchfab.com/ffishAsia-and-floraZia",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "saddle": {
+  "uid": "125c85e8e99d4d199e770f26816638c2",
+  "title": "シマキンチャクフグ Valentin's Sharpnose Puffer",
+  "author": "ffish.asia / floraZia.com",
+  "profile": "https://sketchfab.com/ffishAsia-and-floraZia",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "moray": {
+  "uid": "f7b2e7e06e454392bf7d7ab739658d57",
+  "title": "ウツボ Brutal Moray, Gymnothorax kidako",
+  "author": "ffish.asia / floraZia.com",
+  "profile": "https://sketchfab.com/ffishAsia-and-floraZia",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "bigsquid": {
+  "uid": "8457fc5fb9bc4db8a00fdec43a3f4456",
+  "title": "アオリイカ Bigfin Reef Squid, Sepioteuthis lessoniana",
+  "author": "ffish.asia / floraZia.com",
+  "profile": "https://sketchfab.com/ffishAsia-and-floraZia",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "cuttle": {
+  "uid": "0ddc83f783cd4f82ad06e71b07ef7e94",
+  "title": "コウイカ Golden Cuttlefish, Sepia esculenta",
+  "author": "ffish.asia / floraZia.com",
+  "profile": "https://sketchfab.com/ffishAsia-and-floraZia",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "jplobster": {
+  "uid": "d247cbad85ae4f7c92e2ab450d3a1ffa",
+  "title": "イセエビ ♂ Japanese Spiny Lobster, P. japonicus",
+  "author": "ffish.asia / floraZia.com",
+  "profile": "https://sketchfab.com/ffishAsia-and-floraZia",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "aster": {
+  "uid": "14319712a5f445fe8a1eb461eadf6527",
+  "title": "イトマキヒトデ Starfish, Patiria pectinifera",
+  "author": "ffish.asia / floraZia.com",
+  "profile": "https://sketchfab.com/ffishAsia-and-floraZia",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "grouper": {
+  "uid": "afefbdad11ae4f5da06c6943f7bbf573",
+  "title": "アカハタ Blacktip Grouper, Epinephelus fasciatus",
+  "author": "ffish.asia / floraZia.com",
+  "profile": "https://sketchfab.com/ffishAsia-and-floraZia",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "knifejaw": {
+  "uid": "ba36863e2c8a4f4fb21f31be423f28aa",
+  "title": "イシダイ Barred Knifejaw, Oplegnathus fasciatus",
+  "author": "ffish.asia / floraZia.com",
+  "profile": "https://sketchfab.com/ffishAsia-and-floraZia",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "eagleray": {
+  "uid": "9c71e0342a454334b6dce9e33ed1e31b",
+  "title": "トビエイ Japanese Eagle Ray, Myliobatis tobijei",
+  "author": "ffish.asia / floraZia.com",
+  "profile": "https://sketchfab.com/ffishAsia-and-floraZia",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "clam": {
+  "uid": "af688a0ed6044ab99d0ec20c57fd3b18",
+  "title": "ヒメシャコガイ Crocus Clam, Tridacna crocea",
+  "author": "ffish.asia / floraZia.com",
+  "profile": "https://sketchfab.com/ffishAsia-and-floraZia",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "humpback": {
+  "uid": "5ea6c62f13674df394bd9ff28b502ca5",
+  "title": "Humpback Whale",
+  "author": "AIUM2",
+  "profile": "https://sketchfab.com/Yapoco",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "basking": {
+  "uid": "43dd244cae7d422ab125bd066867ee31",
+  "title": "Basking Shark.zip",
+  "author": "CanYuTsai",
+  "profile": "https://sketchfab.com/canyutsai1",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "goblin": {
+  "uid": "778fd6dec71442a2abd468477ecc3a17",
+  "title": "Goblin Shark.zip",
+  "author": "CanYuTsai",
+  "profile": "https://sketchfab.com/canyutsai1",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "tigershark": {
+  "uid": "8a19770317984b4a9628934acd587a67",
+  "title": "Tiger Shark",
+  "author": "cebraVFX",
+  "profile": "https://sketchfab.com/intervirtual",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "bluefin": {
+  "uid": "88d6e843abfb44d086341323e99b83ac",
+  "title": "クロマグロ Pacific Bluefin Tuna, Thunnus orientalis",
+  "author": "ffish.asia / floraZia.com",
+  "profile": "https://sketchfab.com/ffishAsia-and-floraZia",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "skipjack": {
+  "uid": "9431157b2fce4ea9a72d9cfe3ce37a6d",
+  "title": "カツオ Skipjack Tuna, Katsuwonus pelamis",
+  "author": "ffish.asia / floraZia.com",
+  "profile": "https://sketchfab.com/ffishAsia-and-floraZia",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "saury": {
+  "uid": "0e22cf2a4a34457cbd3d37c4f68a5f6d",
+  "title": "サンマ Pacific Saury, Cololabis saira",
+  "author": "ffish.asia / floraZia.com",
+  "profile": "https://sketchfab.com/ffishAsia-and-floraZia",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "remora": {
+  "uid": "264e04b27c0c42c1a53dcc46f7eaa780",
+  "title": "コバンザメ Live Sharksucker, Echeneis naucrates",
+  "author": "ffish.asia / floraZia.com",
+  "profile": "https://sketchfab.com/ffishAsia-and-floraZia",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "stingray": {
+  "uid": "87fc0c78eafa4a9f95b5739d9b9a23c0",
+  "title": "Common Stingray",
+  "author": "Ian Christopher",
+  "profile": "https://sketchfab.com/ianchrisjohn",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "octopus": {
+  "uid": "7fb48f6cbcd54149bb23837a3ac09b2e",
+  "title": "ミズダコ North Pacific Giant Octopus, E. dofleini",
+  "author": "ffish.asia / floraZia.com",
+  "profile": "https://sketchfab.com/ffishAsia-and-floraZia",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "dory": {
+  "uid": "6dbfc4b0a1dd4f20b628475383cc11bc",
+  "title": "マトウダイ John Dory, Zeus faber",
+  "author": "ffish.asia / floraZia.com",
+  "profile": "https://sketchfab.com/ffishAsia-and-floraZia",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "monkfish": {
+  "uid": "6538a4e7b31949c2a01449b83b196796",
+  "title": "キアンコウ Angler Fish, Lophius litulon",
+  "author": "ffish.asia / floraZia.com",
+  "profile": "https://sketchfab.com/ffishAsia-and-floraZia",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "piranha": {
+  "uid": "cde3fbf23ed64366b5eb953a0bb27510",
+  "title": "Piranha",
+  "author": "Julian Johnson-Mortimer",
+  "profile": "https://sketchfab.com/FreddyFoxFreddy",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "goldfish": {
+  "uid": "5adcbf784df540a0b46dae8950bd3ec6",
+  "title": "Comet goldfish",
+  "author": "somitsu",
+  "profile": "https://sketchfab.com/somitsu",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "amurcat": {
+  "uid": "62643dfb143a48ca97bdb09cd075e680",
+  "title": "ナマズ （マナマズ）♀ Amur Catfish, Silurus asotus",
+  "author": "ffish.asia / floraZia.com",
+  "profile": "https://sketchfab.com/ffishAsia-and-floraZia",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "masu": {
+  "uid": "4f108304ccc444d29c8e658652d97244",
+  "title": "ヤマメ ♂ Masu Salmon, Oncorhynchus masou masou",
+  "author": "ffish.asia / floraZia.com",
+  "profile": "https://sketchfab.com/ffishAsia-and-floraZia",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "ayu": {
+  "uid": "8205b8d00fb24cc6b1e3fade6a74609c",
+  "title": "アユ ♂ Ayu Sweetfish, Plecoglossus altivelis",
+  "author": "ffish.asia / floraZia.com",
+  "profile": "https://sketchfab.com/ffishAsia-and-floraZia",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "loach": {
+  "uid": "6c695dd2636345c3b4d15631e23a25ca",
+  "title": "ドジョウ Weather loach, Misgurnus anguillicaudatus",
+  "author": "ffish.asia / floraZia.com",
+  "profile": "https://sketchfab.com/ffishAsia-and-floraZia",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "palechub": {
+  "uid": "44f5bb54600d42619bc7e65c8fe909e7",
+  "title": "オイカワ ♂ Pale Chub, Zacco platypus",
+  "author": "ffish.asia / floraZia.com",
+  "profile": "https://sketchfab.com/ffishAsia-and-floraZia",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "crayfish": {
+  "uid": "2c8fd6e8f66742c48644fe725241c1a8",
+  "title": "アメリカザリガニ ♂ Swamp Crayfish, Procambarus clarkii",
+  "author": "ffish.asia / floraZia.com",
+  "profile": "https://sketchfab.com/ffishAsia-and-floraZia",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "swordtail": {
+  "uid": "5c2e01b2e43b4b3fa0212dc5b23fd2ea",
+  "title": "ソードテール Green Swordtail, Xiphophorus helleri",
+  "author": "ffish.asia / floraZia.com",
+  "profile": "https://sketchfab.com/ffishAsia-and-floraZia",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "rosefish": {
+  "uid": "a02350b4960248f78f712c9f7b8edac2",
+  "title": "タイリクバラタナゴ Rose Bitterling, Rhodeus ocellatus",
+  "author": "ffish.asia / floraZia.com",
+  "profile": "https://sketchfab.com/ffishAsia-and-floraZia",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "bearded": {
+  "uid": "d76dc0e063b242f8bde9a072a2f0b855",
+  "title": "Bearded Dragon",
+  "author": "RISD Nature Lab",
+  "profile": "https://sketchfab.com/RISDNaturelab",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "ringgecko": {
+  "uid": "dca43c9029834a06bb6334f2068f85b2",
+  "title": "Model 8 - Moorish gecko",
+  "author": "DigitalLife3D",
+  "profile": "https://sketchfab.com/DigitalLife3D",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "mamushi": {
+  "uid": "6c0a89fdbce44ebc933a04f27326bf98",
+  "title": "ニホンマムシ Japanese Pit Viper, Gloydius blomhoffii",
+  "author": "ffish.asia / floraZia.com",
+  "profile": "https://sketchfab.com/ffishAsia-and-floraZia",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "iguana": {
+  "uid": "7f6ecf8aa7614737a4d6108cd4ec6ca7",
+  "title": "Common Green Iguana",
+  "author": "RISD Nature Lab",
+  "profile": "https://sketchfab.com/RISDNaturelab",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "house": {
+  "uid": "50eca44a12d84a39b500658f2f8d891e",
+  "title": "Model 58A - House gecko",
+  "author": "DigitalLife3D",
+  "profile": "https://sketchfab.com/DigitalLife3D",
+  "license": "CC BY-NC 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+ },
+ "grasslizard": {
+  "uid": "8ec4811184f34fc5b6699eca34008f68",
+  "title": "ニホンカナヘビ Grass Lizard, Takydromus tachydromoides",
+  "author": "ffish.asia / floraZia.com",
+  "profile": "https://sketchfab.com/ffishAsia-and-floraZia",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "easternbox": {
+  "uid": "a6cb1a3f3e2d4087af82c45c91db4135",
+  "title": "Eastern Box Turtle",
+  "author": "RISD Nature Lab",
+  "profile": "https://sketchfab.com/RISDNaturelab",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "firebelly": {
+  "uid": "e32979b75906415eb8dc511b078856a0",
+  "title": "アカハライモリ ♀ Japanese newt, Cynops pyrrhogaster",
+  "author": "ffish.asia / floraZia.com",
+  "profile": "https://sketchfab.com/ffishAsia-and-floraZia",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "whites": {
+  "uid": "ed77b869c1aa49cfa1305724b28f3b94",
+  "title": "Model 23 - Whites Tree Frog",
+  "author": "DigitalLife3D",
+  "profile": "https://sketchfab.com/DigitalLife3D",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "fowler": {
+  "uid": "268e8fe5175e49c38b632329337fd002",
+  "title": "Model 11- Fowlers Toad",
+  "author": "DigitalLife3D",
+  "profile": "https://sketchfab.com/DigitalLife3D",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "mint": {
+  "uid": "d8b713dcb9a140d29ec1af6765d500fc",
+  "title": "Model 41 - Phyllobates terriblis \"Mint\" Morph",
+  "author": "DigitalLife3D",
+  "profile": "https://sketchfab.com/DigitalLife3D",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "japanesetree": {
+  "uid": "b59ebf67d74f4a928011703b19c2483f",
+  "title": "ニホンアマガエル Tree Frog, Dryophytes japonicus",
+  "author": "ffish.asia / floraZia.com",
+  "profile": "https://sketchfab.com/ffishAsia-and-floraZia",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "tryp": {
+  "uid": "6395f798f7d243e19975a55b76608a8b",
+  "title": "カブトムシ ♂ Rhinoceros Beetle, Trypoxylus dichotomus",
+  "author": "ffish.asia / floraZia.com",
+  "profile": "https://sketchfab.com/ffishAsia-and-floraZia",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "cicada": {
+  "uid": "61f14feef04842bf8dd333842bcf3532",
+  "title": "アブラゼミ ♀ Large Brown Cicada, G. nigrofuscata",
+  "author": "ffish.asia / floraZia.com",
+  "profile": "https://sketchfab.com/ffishAsia-and-floraZia",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "saw": {
+  "uid": "5957188ae0994850add29f9038553c95",
+  "title": "ノコギリクワガタ ♂L Sawtooth Stag Beetle",
+  "author": "ffish.asia / floraZia.com",
+  "profile": "https://sketchfab.com/ffishAsia-and-floraZia",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "centipede": {
+  "uid": "456c8d2b022f4aaabf2fe843e872a282",
+  "title": "トビズムカデ Centipede, Scolopendra mutilans",
+  "author": "ffish.asia / floraZia.com",
+  "profile": "https://sketchfab.com/ffishAsia-and-floraZia",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "locust": {
+  "uid": "32e3aa96bdd443d5837f172e57f77c24",
+  "title": "トノサマバッタ ♀ Migratory Locust, Locust migratoria",
+  "author": "ffish.asia / floraZia.com",
+  "profile": "https://sketchfab.com/ffishAsia-and-floraZia",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "stick": {
+  "uid": "d5b278d3353e4aaf9386e4cca6306df7",
+  "title": "トゲナナフシ Spined Stick Insects, Neohirasea japonica",
+  "author": "ffish.asia / floraZia.com",
+  "profile": "https://sketchfab.com/ffishAsia-and-floraZia",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "rhyothemis": {
+  "uid": "b8b1543c32964c49943bb1d8ac1db9b2",
+  "title": "チョウトンボ Butterfly Dragonfly, R. fuliginosa",
+  "author": "ffish.asia / floraZia.com",
+  "profile": "https://sketchfab.com/ffishAsia-and-floraZia",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "joro": {
+  "uid": "77a30e2a1d7d4fc98a30b549ce10e185",
+  "title": "ジョロウグモ Joro Spider, Nephila clavata",
+  "author": "ffish.asia / floraZia.com",
+  "profile": "https://sketchfab.com/ffishAsia-and-floraZia",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "giantswallow": {
+  "uid": "2671fc15b02642bfb20507c6e5f14d6b",
+  "title": "Papilio cresphontes - Giant Swallowtail",
+  "author": "Frank McMains",
+  "profile": "https://sketchfab.com/frankmcmains",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "giantwasp": {
+  "uid": "fa30889780354fa7ad14cb2a7e760326",
+  "title": "オオスズメバチ Asian Giant Hornet, Vespa mandarinia",
+  "author": "ffish.asia / floraZia.com",
+  "profile": "https://sketchfab.com/ffishAsia-and-floraZia",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "chafer": {
+  "uid": "92d86ba23a814868b52b9a160603bb39",
+  "title": "カナブン Drone Beetle, Rhomborrhina japonica",
+  "author": "ffish.asia / floraZia.com",
+  "profile": "https://sketchfab.com/ffishAsia-and-floraZia",
+  "license": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ }
+}

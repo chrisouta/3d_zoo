@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><title>森屿动物园 · 全园地图与游线设计</title>
+<link rel="icon" href="assets/emblem.svg"><link rel="stylesheet" href="book.css">
+<style>
+@page{size:1600px 1080px;margin:0}
+:root{--ink:#163930;--tone:#8a693b;--sage:#456052;--line:#cfcfbf;--paper:#fbf9f2}
+body{margin:0;width:1600px;padding:0;background:var(--paper);font:18px/1.5 var(--sans);color:var(--ink)}
+.sheet{width:1600px;height:1080px;padding:44px 55px 35px;break-after:page;position:relative}
+.sheet:last-child{break-after:auto}
+.brand,.row,.logo,.facts,.reg,.line1,.guide,.foot{display:flex;align-items:center}
+.row,.line1,.foot{justify-content:space-between}
+.row{height:92px;border-bottom:1.55px solid #264839;padding:0 0 23px}
+.brand img{height:72px;width:72px;margin-right:20px}
+h1{font-size:35px;line-height:1.2;letter-spacing:3.3px}
+.heading{padding-left:34px;margin-left:35px;border-left:1px solid #b2bdae;font:31px var(--serif);letter-spacing:.045em}
+.rom{font:15px Marcellus;letter-spacing:.14em;text-transform:uppercase;color:var(--tone)}
+.brand .rom{margin-top:5px}
+.facts{gap:43px;letter-spacing:.5px}
+.facts b{font:35px Marcellus;color:var(--tone);padding-right:7px;letter-spacing:0}
+.foot{border-top:1.5px solid #264839;padding-top:20px;position:absolute;bottom:32px;left:55px;right:55px;font-size:17.5px;color:var(--sage)}
+.foot .rom{font-size:15px;letter-spacing:.102em;color:var(--ink)}
+.foot a{color:var(--ink);border-bottom:1px solid #a48d60;padding-bottom:2px}
+.layout{display:grid;grid-template-columns:984px 1fr;gap:40px;padding-top:27px}
+.plan .atlas{width:984px;height:auto;display:block;margin:0;aspect-ratio:728 / 562}
+.key{display:flex;align-items:center;gap:21px;padding-top:17px;font-size:17px;color:var(--sage)}
+.key span{display:inline-flex;align-items:center;gap:9px}
+.key i{height:0;width:47px;border-top:4px dotted #96734a}
+.key span:first-child i{border-top-style:solid;border-color:#406653}
+.key span:last-child{margin-left:auto}
+.legend{display:grid;grid-template-rows:repeat(5,1fr);height:801px;margin-top:-3px}
+.reg{display:block;color:var(--t);border-top:1px solid var(--line);padding-top:16px}
+.reg:first-child{border-top:none;padding-top:2px}
+.line1{margin-bottom:10px}
+.line1 a{display:flex;align-items:center;font:26px var(--serif);font-weight:550;letter-spacing:.03em}
+.line1 a strong{display:inline-grid;place-items:center;letter-spacing:0;font:24px Marcellus;color:#fff8df;background:var(--t);border-radius:50%;width:40px;height:40px;margin-right:13px}
+.line1 .rom{font-size:12px;letter-spacing:.084em;margin:4px 0 0 14px;color:var(--t)}
+.counter{font:18px var(--serif);white-space:nowrap}
+.group{display:grid;grid-template-columns:1fr 1fr;row-gap:6px;padding:0 0 7px 5px}
+.group a{color:var(--ink);font:18.3px/1.4 var(--sans);display:flex}
+.group b{font:19px/1.4 Marcellus;color:var(--t);width:48px}
+.group a:hover,.line1 a:hover{text-decoration:underline}
+.subhead{font:23px var(--serif);letter-spacing:.055em}
+.guide{gap:35px;padding:30px 0 31px;border-bottom:1px solid var(--line)}
+.poster{display:grid;grid-template-columns:repeat(5,1fr);gap:22px;padding-top:31px}
+.poster h2{color:var(--t);font:24.6px/1.35 var(--serif);margin:7px 0 12px}
+.poster .desc{font-size:18px;line-height:1.8;text-align:justify}
+.poster .photo{display:block;width:100%;height:207px;background:#d8dfcd;object-fit:cover}
+.poster .rom{color:var(--t);letter-spacing:.072em;margin-top:18px;font-size:15px}
+.poster figure{position:relative;margin:0}
+.poster figcaption{position:absolute;bottom:10px;left:12px;padding:5px 10px 6px;font-size:15px;color:white;background:#12332cde}
+.intro{flex:1}
+.intro h2{font:30px/1.4 var(--serif);margin:3px 0 15px}
+.intro p{font-size:19.2px;line-height:1.87;width:518px;text-align:justify}
+.intro .rom{color:var(--tone);font-size:14px}
+.gates{display:grid;width:884px;grid-template-columns:repeat(2,1fr);gap:5px}
+.gates figure{margin:0;position:relative}
+.gates .photo{width:100%;height:249px}
+.gates figcaption{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,#071f1adc);color:white;padding:40px 18px 12px;font-size:17px}
+#trips{display:flex;gap:23px;border-top:1px solid var(--line);align-items:center;margin-top:29px;padding-top:23px}
+#trips h3{font-size:21px;color:var(--tone);margin-right:auto}
+#trips a{border-bottom:1px solid #c8b79c;padding-bottom:2px}
+</style></head>
+<body>
+<div class="sheet" id="one"></div>
+<div class="sheet" id="two"></div>
+<script type="module">
+import {atlas} from './atlas.js'
+import {hamlets,HUB,publicId,walkMetres,code} from './delta.js'
+import {exhibits} from './collection.js'
+import {areas} from './plan.js'
+const base='./?lang=zh',zone=id=>base+'#zone/'+publicId(id),sky=base+'&aerial'
+const title=(name,right)=>`<div class="row"><a class="brand" href="${sky}"><img src="assets/emblem.svg" alt=""><div><h1>森屿动物园</h1><div class="rom">Wild Isle Zoo</div></div><div class="heading">${name}</div></a>${right}</div>`
+const foot=(n,txt,links)=>`<div class="foot"><div class="rom">Wild Isle &nbsp; / &nbsp; ${n===1?'Park Map':'Visitor Trails'} &nbsp; 0${n}</div><span>${txt}</span><div>${links}</div></div>`
+const count=`<div class="facts"><span><b>${hamlets.length}</b> 大区</span><span><b>${areas.length}</b> 展区</span><span><b>${exhibits.length}</b> 种动物</span><span><b>${(walkMetres/1000).toFixed(2)} km</b> 步道总长</span></div>`
+const legend=hamlets.map((a,j)=>`<div class="reg" style="--t:${a.tone}">
+<div class="line1"><a href="${zone(a.lead)}"><strong>${String.fromCharCode(65+j)}</strong>${a.name[0]} <span class="rom">${a.en}</span></a><span class="counter">${exhibits.filter(e=>a.ids.includes(e.zone)).length} 种</span></div>
+<div class="group">${a.ids.map(i=>`<a href="${zone(i)}"><b>${code(i)}</b>${areas[i].title[0]}</a>`).join('')}</div></div>`).join('')
+const guide='<a href="guidebook.html?lang=zh">动物导览册</a>'
+one.innerHTML=title('全园地图',count)+`<div class="layout"><div class="plan">${atlas(-1,0)}
+<div class="key"><span><i></i>展区步道</span><span><i></i>联络路与栈桥</span><span>W　湖心导览亭</span><span>比例尺按园内距离绘制，动物图标仅标示位置。</span></div></div><div class="legend">${legend}</div></div>`+foot(1,'点击右侧展区名称进入三维园区，或在园内地图选择目的地，沿路漫游。','<a href="'+sky+'">全园鸟瞰</a>　 /　 <a href="'+zone(HUB)+'">湖心导览亭</a>　 /　 '+guide)
+const sections=[
+ ['先看地平线，再看脚下',0,'地面步道朝向草原水塘，让长颈鹿、斑马和远处的兽群出现在同一视野。转上侧面的木道，就能从树冠下俯看狐獴的活动地。'],
+ ['循雪线走进竹林',13,'从针叶林缓慢上坡，到约高出湖心亭 10 米的冰岸。转过岩脊，视野从白色海岸收回到竹林，寻找坡上的大熊猫和牦牛。'],
+ ['沿着林冠换个高度',3,'在浅水边看游禽，从瀑布旁登上高架支路。沿途改变观察高度，回到低处再看鸟类栖木和林床上的小动物。'],
+ ['让眼睛慢下来',18,'两座相连的玻璃穹顶围绕绿岛展开。沿外圈看铭牌，点选后镜头靠近叶面，蛛网和蝴蝶的翅脉就能看清。'],
+ ['潜入一条河的下游',19,'先看河床和沉木，再穿过透明隧道，抬头追随鸢鲼。珊瑚礁后方的远洋大窗可以同时容纳鱼群和鲸的完整轮廓。']
+]
+const image=(id,src,caption)=>`<a href="${zone(id)}"><figure><img class="photo" src="${src}"><figcaption>${caption}</figcaption></figure></a>`
+const band=sections.map(([title,i,description],j)=>{
+ const a=hamlets[j]
+ const src=i===3?'canopy.webp':i===18?'views/giantswallow.webp':'views/zone-'+i+'.webp'
+ return `<div style="--t:${a.tone}">${image(i,src,code(i)+'　'+areas[i].title[0])}<div class="rom">${String.fromCharCode(65+j)}　/　${a.name[0]}</div><h2>${title}</h2><p class="desc">${description}</p></div>`
+}).join('')
+two.innerHTML=title('游线设计','<div class="subhead">从雪岭到外海，跟着水流换视角</div>')+`<div class="guide">
+<div class="intro"><div class="rom">W　 /　 Lake Pavilion</div><h2>在湖心选方向，在林间走支路</h2><p>从湖心亭出发，四座桥分别通往西侧河谷、北侧雪岭、东侧森林和南岸水族馆。温室连着林缘和河岸，可从两边进入。八条户外支路沿途分出，在观景亭停留后能接回原路，不必折返。想走短线，可以从地图直接去任意一站。</p></div>
+<div class="gates">${image(HUB,'pavilion.webp','W　湖心导览亭')}${image(8,'gate.webp','B　雪岭源流入口')}</div></div>
+<div class="poster">${band}</div>
+<div id="trips"><h3>三条短途散步建议</h3><a href="${zone(0)}">草原看兽群　 A1 → A2 → A3</a>　 <a href="${zone(16)}">林下到花间　 C3 → C4 → D1 → D2</a>　 <a href="${zone(9)}">河口看鱼群　 E1 → E2 → E3</a></div>`+foot(2,'步行视点约高 1.65 米。动物按各自的测量指标定标，远洋观察窗模拟开放海域。','<a href="'+sky+'">三维漫游</a>　 /　 '+guide)
+window.ready=true
+</script></body></html>

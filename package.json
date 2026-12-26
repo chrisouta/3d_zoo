@@ -1,0 +1,11 @@
+{
+  "name": "wild-isle-zoo",
+  "version": "3.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "node serve.mjs",
+    "start": "node serve.mjs",
+    "test": "node verify.mjs"
+  }
+}

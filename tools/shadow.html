@@ -1,0 +1,143 @@
+<!doctype html><meta charset="utf-8" /><link rel="icon" href="assets/emblem.svg" /><canvas
+  id="canvas"
+></canvas>
+<script type="module">
+  import * as T from './three.module.min.js'
+  import { group, PI, v, time, waitImages, setLite } from './space.js'
+  import { animal } from './specimen.js'
+  import { exhibits } from './collection.js'
+  import { tools } from './form.js'
+  import { python, gecko } from './reptiles.js'
+  import { morpho } from './insects.js'
+  import { medusa } from './medusa.js'
+  let renderer = new T.WebGLRenderer({ canvas, alpha: true, antialias: true, preserveDrawingBuffer: true })
+  renderer.setSize(600, 600)
+  let cam = new T.OrthographicCamera(-1, 1, 1, -1, 0.00001, 1000)
+  window.paint = async (id, illustration = false) => {
+    let scene = new T.Scene(),
+      item = exhibits.find((a) => a.id === id),
+      home = group(scene)
+    if (id === 'ant') {
+      ;(await import('./atta.js')).leafcutter(home)
+    } else if (item.site.opt.anatomy) {
+      const F = tools(9285)
+      home.scale.setScalar(0.001)
+      let x = { python, gecko, morpho }[id](home, F)
+      x.move(0.4)
+    } else if (id === 'jelly') medusa(home, item.size, 0.8)
+    else {
+      let a = await animal(home, id, item.size, {
+        phase: item.site.opt.phase || 0.22,
+        noBase: true,
+        profile: true,
+        motion: false,
+        clip: item.site.opt.clip,
+      })
+      a.play(0.012, 0.6)
+    }
+    scene.updateMatrixWorld(true)
+    const vp = new T.Box3().setFromObject(home, true),
+      ctr = vp.getCenter(v()),
+      bounds = vp.getSize(v())
+    const width = 1.12 * Math.max(...bounds.toArray())
+    let dir = v(1, 0, 0)
+    if (
+      item.metric === 'span' ||
+      ['python', 'gecko', 'lemur', 'chameleon', 'sloth', 'jelly', 'komodo', 'tortoise', 'cobra'].includes(id)
+    )
+      dir.set(0, 0.15, 1)
+    if (
+      [
+        'eagle',
+        'manta',
+        'morpho',
+        'monarch',
+        'cobra',
+        'dragonfly',
+        'limulus',
+        'scorpion',
+        'beetle',
+        'komodo',
+        'tortoise',
+        'tokay',
+        'ant',
+        'flying',
+        'eagleray',
+        'stingray',
+        'rhyothemis',
+        'saw',
+        'aster',
+        'centipede',
+        'giantswallow',
+        'chafer',
+        'shelduck',
+        'alligator',
+        'mamushi',
+        'stick',
+        'giantwasp',
+        'joro',
+      ].includes(id)
+    )
+      dir.y = 3.65
+    if (['cobra', 'monarch', 'eagle', 'morpho', 'manta'].includes(id)) dir.x = 0
+    if (id === 'cobra') dir.set(0.96, 0.36, 0.02)
+    if (id === 'tortoise') dir.set(1, 0.26, 0.05)
+    if (id === 'lemur') dir.set(0.89, 0, 0.44)
+    if (id === 'ant') dir.set(1, 0.19, 0.3)
+    if (id === 'fringe') dir.set(0, 0.16, 1)
+    if (['hippo', 'jaguar', 'buffalo', 'tiger', 'eleaf'].includes(id)) dir.z = 0.34
+    if (['ghowl', 'owl', 'emperor', 'littlepeng', 'afpeng', 'macaw', 'fox'].includes(id)) dir.z = 0.5
+    cam.position.copy(ctr).addScaledVector(dir.normalize(), width * 1.81)
+    cam.left = cam.bottom = -width * 0.5
+    cam.right = cam.top = width * 0.5
+    cam.near = width * 0.03
+    cam.far = width * 3.4
+    cam.lookAt(ctr)
+    cam.updateProjectionMatrix()
+    if (illustration) {
+      const light = new T.DirectionalLight(0xffefd0, 2.94)
+      light.position.set(3.4, 3.2, 2.76)
+      scene.add(light, new T.HemisphereLight(0xfffaf0, 0xffeddf, 2.24))
+      scene.traverse((obj) => {
+        if (obj.isMesh && obj.material?.map) obj.material.map.anisotropy = 8
+      })
+      await waitImages()
+    } else scene.overrideMaterial = new T.MeshBasicMaterial({ color: 0xffffff, side: T.DoubleSide })
+    renderer.render(scene, cam)
+    let side = document.createElement('canvas')
+    side.width = side.height = 600
+    let c = side.getContext('2d')
+    c.drawImage(canvas, 0, 0)
+    let data = c.getImageData(0, 0, 600, 600).data
+    let x0 = 600,
+      x1 = 0,
+      y0 = 600,
+      y1 = 0,
+      count = 0
+    for (let j = 0; j < 600; j++)
+      for (let i = 0; i < 600; i++) {
+        if (data[(j * 600 + i) * 4 + 3] > 68) {
+          count++
+          x0 = Math.min(x0, i)
+          y0 = Math.min(y0, j)
+          x1 = Math.max(x1, i)
+          y1 = Math.max(y1, j)
+        }
+      }
+    const w = x1 - x0 + 1,
+      h = y1 - y0 + 1
+    if (!count) throw Error(id + ' no pixels')
+    const o = document.createElement('canvas')
+    o.width = w
+    o.height = h
+    o.getContext('2d').drawImage(side, x0, y0, w, h, 0, 0, w, h)
+    return {
+      w: (w / 600) * width,
+      h: (h / 600) * width,
+      ratio: count / w / h,
+      src: o.toDataURL('image/webp', 0.89).split(',')[1],
+    }
+  }
+  window.ids = exhibits.map((e) => e.id)
+  window.ready = true
+</script>

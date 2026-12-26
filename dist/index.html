@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#142e27" />
+    <meta
+      name="description"
+      content="探索森屿动物园的 5 个大区、21 个展区与 200 种动物。飞越雪岭，沿树冠步道漫步，走进透明水下隧道。Explore 200 species in five regions at Wild Isle Zoo."
+    />
+    <title>森屿动物园 · 三维漫游</title>
+    <link rel="icon" href="assets/emblem.svg" />
+    <link rel="preload" as="font" href="assets/marcellus.woff2" type="font/woff2" crossorigin />
+    <link rel="preload" as="image" href="views/arrival.webp" media="(min-width:761px)" />
+    <link rel="preload" as="image" href="views/arrival-mobile.webp" media="(max-width:760px)" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="facilities.css" />
+    <link rel="modulepreload" href="three.core.min.js" />
+    <link rel="modulepreload" href="three.module.min.js" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <div id="stageWrap">
+      <canvas id="world" tabindex="0" aria-label="三维园区"></canvas>
+      <div id="cover">
+        <img
+          id="arrival"
+          alt=""
+          srcset="views/arrival-mobile.webp 650w, views/arrival.webp 1920w"
+          sizes="(max-width:760px) 205px, 1920px"
+          src="views/arrival.webp"
+          draggable="false"
+          fetchpriority="high"
+        />
+      </div>
+      <div id="shading"></div>
+    </div>
+    <main id="ui">
+      <header id="banner" class="ab">
+        <button id="brand" class="paper" data-action="map"></button>
+        <nav id="toolbar"></nav>
+      </header>
+      <div id="provisions" class="ab"></div>
+      <div id="markers" class="ab"></div>
+      <div id="skyPins" class="ab"></div>
+      <div id="excursion" class="ab"></div>
+      <div id="stick"><i></i></div>
+      <div id="bottom" class="ab"></div>
+      <div id="hints" class="ab"></div>
+      <div id="dial" class="ab"></div>
+      <div id="inspector" class="ab"></div>
+      <div id="touring" class="ab"></div>
+      <div id="magnify" class="ab"></div>
+      <button id="lengthBar" class="ab" data-action="scale" hidden><span></span><i></i></button>
+      <div id="station" class="ab"></div>
+      <div id="popover" class="paper" hidden></div>
+    </main>
+    <section id="inside" hidden></section>
+    <button id="recover" hidden data-action="clean"></button>
+    <div id="load" role="status">
+      <img src="assets/emblem.svg" width="25" height="25" alt="" /><span></span>
+    </div>
+    <div id="message" role="status" aria-live="polite"></div>
+    <dialog id="modal"><div id="sheet"></div></dialog>
+    <noscript>请启用 JavaScript 参观森屿动物园。Please enable JavaScript to explore Wild Isle Zoo.</noscript>
+  </body>
+</html>

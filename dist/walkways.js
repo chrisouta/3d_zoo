@@ -2,45 +2,10 @@ import { counters } from './stops.js'
 import { portalGap } from './den-portal.js'
 import { districtGate } from './gateways.js'
 import * as T from './three.module.min.js'
-import {
-  PI,
-  TAU,
-  DEG,
-  rng,
-  v,
-  group,
-  geometry,
-  mesh,
-  Build,
-  instances,
-  matrix,
-  lite,
-  shade,
-  surface,
-  unlit,
-  clamp,
-  mix,
-  smooth,
-} from './space.js'
-import {
-  deckLevel,
-  frames,
-  links,
-  paths,
-  HUB,
-  spurs,
-  junctions,
-  lane,
-  code,
-  isGallery,
-  isSea,
-  hamlets,
-  districtOf,
-  pointOn,
-} from './delta.js'
+import { PI, TAU, v, group, geometry, mesh, Build, matrix, lite, surface, mix } from './space.js'
+import { deckLevel, frames, links, HUB, spurs, junctions, code, isGallery, isSea, pointOn } from './delta.js'
 import { areas } from './plan.js'
-import { finishes, panel, plaque, bench } from './promenade.js'
-import { Nursery } from './garden.js'
+import { finishes, panel } from './promenade.js'
 const disc = new T.CylinderGeometry(1, 1, 1, 56)
 disc.userData.shared = true
 const turns = new Map()

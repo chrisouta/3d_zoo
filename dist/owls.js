@@ -1,5 +1,5 @@
 import * as T from './three.module.min.js'
-import { group, mesh, v, lite, noise, smooth as s, mix, rng } from './space.js'
+import { group, mesh, v, noise, smooth as s, mix, rng } from './space.js'
 import { bird } from './plumage.js'
 import { Anatomy } from './anatomy.js'
 import { loft, hue, paint, velvet } from './pelt.js'

@@ -6,6 +6,20 @@ export const mirrorMap = { value: null },
   mirrorMatrix = { value: new T.Matrix4() },
   mirrorStrength = { value: 0 },
   mirrorHeight = { value: -0.61 }
+// Close-ups cut away planting and herd mates between the lens and the animal. The near
+// plane cannot do this: it would also slice through the bank and the water.
+const foreground = new T.Plane(v(0, 0, -1), 1e6)
+export function trimForeground(node) {
+  if (node.userData.water || node.geometry?.userData.grid) return
+  if (node.material) for (const m of [node.material].flat()) m.clippingPlanes = [foreground]
+  for (const n of node.children) trimForeground(n)
+}
+export function setForeground(camera, distance = 0) {
+  if (distance > 0) {
+    const n = camera.getWorldDirection(v())
+    foreground.setFromNormalAndCoplanarPoint(n, camera.position.clone().addScaledVector(n, distance))
+  } else foreground.set(foreground.normal, 1e6)
+}
 function planar(renderer, scene) {
   const image = new T.WebGLRenderTarget(600, 360, { type: T.HalfFloatType })
   const camera = new T.PerspectiveCamera(),
@@ -54,6 +68,11 @@ function planar(renderer, scene) {
     camera.far = eye.far
     camera.projectionMatrix.copy(eye.projectionMatrix)
     const m = camera.projectionMatrix.elements
+    // The mirrored view runs right to left. Flip the lens shift that makes room
+    // for the field card, or the reflection stops short of the frame.
+    m[8] *= -1
+    // Leave a margin, so ripples at the edge of the picture still find a reflection.
+    for (const k of [0, 5, 8, 9]) m[k] *= 0.88
     // Oblique clip at the waterline keeps the underside of the lake out of the mirror.
     plane.set(v(0, 1, 0), -h).applyMatrix4(camera.matrixWorldInverse)
     c.set(...plane.normal.toArray(), plane.constant)
@@ -256,6 +275,7 @@ export function optics(stage) {
     else mirrorStrength.value = 0
     if (!mode || !post) {
       scenePass(door)
+      stage.stats = { ...renderer.info.render }
       return
     }
     renderer.getDrawingBufferSize(size)

@@ -1,8 +1,8 @@
 // Red panda. All coordinates in metres, with a 60 cm nose to rump length.
 // Each region has its own cross-sections, pigment field and direction of fur.
 import * as T from './three.module.min.js'
-import { v, clamp, smooth as s, mix, group, mesh, rng, shade, lite, noise, TAU } from './space.js'
-import { velvet, hue, loft, paint, skin } from './pelt.js'
+import { v, clamp, smooth as s, group, rng, shade, noise, TAU } from './space.js'
+import { velvet, hue, loft, paint } from './pelt.js'
 import { Anatomy } from './anatomy.js'
 import { event, curve } from './articulate.js'
 

@@ -1,13 +1,12 @@
 import { stopsText, denIn, dens, counterIn, counters } from './stops.js'
 import { places } from './facilities.js'
-import { hamlets, frames, HUB, walkMetres, circuit, districtOf, paths } from './delta.js'
-import { route, station } from './navigation.js'
+import { hamlets, HUB, walkMetres, circuit, districtOf } from './delta.js'
+import { route } from './navigation.js'
 import { terms, choices, locales } from './words.js'
-import { byId, exhibits, measure, featured, routes, routeNames } from './collection.js'
+import { byId, exhibits, measure, routes, routeNames } from './collection.js'
 import { areas } from './plan.js'
 import { icons } from './icons.js'
 import { atlas, code, miniPlan } from './atlas.js'
-import { cycle, isMobile } from './space.js'
 
 export const $ = (s) => document.querySelector(s)
 export const html = (selector, value) => {
@@ -847,7 +846,14 @@ export function display(state) {
         ['M', 'map'],
         ['C', 'guide'],
         ['T', 'routes'],
+        ['U', 'places'],
+        ['V', 'sky'],
+        ['[ ]', 'hop'],
         ['Enter', 'see'],
+        ['J K', 'cycle'],
+        ['I', 'details'],
+        ['B', 'save'],
+        ['+ −', 'zooming'],
         ['L', 'names'],
         ['R', 'reset'],
         ['N', 'night'],
@@ -855,6 +861,7 @@ export function display(state) {
         ['P', 'camera'],
         ['G', 'wide'],
         ['F', 'sit'],
+        ['/', 'controls'],
         ['Esc', 'back'],
       ]
         .map(([a, b]) => '<span><kbd>' + a + '</kbd>' + t(b) + '</span>')

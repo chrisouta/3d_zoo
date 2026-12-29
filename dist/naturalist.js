@@ -1,5 +1,5 @@
 import * as T from './three.module.min.js'
-import { v, lite, smooth as s, clamp, noise } from './space.js'
+import { v, lite, smooth as s } from './space.js'
 import { finishSurface } from './landfinish.js'
 import { refine } from './reefmesh.js'
 import { portraits } from './portraits.js'

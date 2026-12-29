@@ -2,7 +2,7 @@ import { doorSites, concessions, denIn } from './stops.js'
 import { catalog } from './catalog.js'
 import { locales } from './words.js'
 import { areas } from './plan.js'
-import { HUB, circuit, districtOf, hamlets, frames, paths, links, junctions, code, pointOn } from './delta.js'
+import { HUB, circuit, districtOf, hamlets, frames, links, junctions, code } from './delta.js'
 export { code } from './delta.js'
 
 function line(points) {

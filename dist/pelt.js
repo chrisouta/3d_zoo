@@ -1,7 +1,7 @@
 // Vertex-painted sections and tapered guard hairs. All positions are in the
 // local bind frame. A comb function sets the direction of growth on each part.
 import * as T from './three.module.min.js'
-import { v, lite, clamp, smooth, TAU, rng, mesh } from './space.js'
+import { v, lite, clamp, TAU, rng, mesh } from './space.js'
 const pi = Math.PI
 const { sin, cos, sqrt, abs, min, max } = Math
 export const hue = (x) => new T.Color(x)

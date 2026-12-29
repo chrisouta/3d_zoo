@@ -1,5 +1,5 @@
 import * as T from './three.module.min.js'
-import { TAU, rng } from './space.js'
+import { rng } from './space.js'
 const leafMaps = {}
 export function cuticle(tone) {
   if (leafMaps[tone]) return leafMaps[tone]

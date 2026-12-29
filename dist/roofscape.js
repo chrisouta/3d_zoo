@@ -5,7 +5,6 @@ import * as T from './three.module.min.js'
 import {
   PI,
   TAU,
-  DEG,
   v,
   group,
   surface,
@@ -16,23 +15,10 @@ import {
   precinct,
   rng,
   colorMap,
-  unlit,
-  lite,
   mix,
 } from './space.js'
-import {
-  frames,
-  HUB,
-  spurs,
-  isSea,
-  isLand,
-  isGallery,
-  lane,
-  pointOn,
-  districtOf,
-  projection,
-} from './delta.js'
-import { finishes, panel, bench, nameBoard } from './promenade.js'
+import { frames, HUB, spurs, isSea, isLand, isGallery, pointOn, districtOf, projection } from './delta.js'
+import { finishes, nameBoard } from './promenade.js'
 import { slope, landForm, ripple } from './landscape.js'
 const drum = new T.CylinderGeometry(1, 1, 1, 72)
 const cone = new T.CylinderGeometry(0.115, 1, 1, 12)

@@ -13,21 +13,16 @@ import {
   clamp,
   smooth,
   group,
-  texture,
   mesh,
   shade,
   matrix,
   geometry,
   Build,
-  instances,
-  fb,
-  colorMap,
   lite,
   surface,
-  time,
 } from './space.js'
 import { Nursery } from './garden.js'
-import { animal, dimensions } from './specimen.js'
+import { animal } from './specimen.js'
 import { catalog } from './catalog.js'
 import { tools } from './form.js'
 import { morpho } from './insects.js'

@@ -1,7 +1,7 @@
 import { mmRelief, cornea } from './mini-surface.js'
 import { bindParts, event, ramp, timing } from './mini-joints.js'
 import * as T from './three.module.min.js'
-import { v, group, lite, rng, mesh, PI, TAU, geometry, shade } from './space.js'
+import { v, group, lite, rng, mesh, PI, geometry, shade } from './space.js'
 import { Anatomy, cuticle } from './anatomy.js'
 const chitin = new T.Color(0x7f351c),
   garnet = new T.Color(0x742914),

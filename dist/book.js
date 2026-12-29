@@ -4,7 +4,7 @@ import { exhibits, byId, routes, routeNames, measure } from './collection.js'
 import { locales, voices, terms, choices } from './words.js'
 import { profiles } from './profiles/sizes.js'
 import { atlas, code } from './atlas.js'
-import { escapeText as safe, link } from './ui.js'
+import { link } from './ui.js'
 
 const l = Math.max(0, locales.indexOf(new URLSearchParams(location.search).get('lang')))
 const L = locales[l],

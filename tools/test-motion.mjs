@@ -20,10 +20,11 @@ const body = `<!doctype html><link rel="icon" href="assets/emblem.svg">
 import {engine} from './engine.js'
 import * as T from './three.module.min.js'
 import {time} from './space.js'
-window.fixture={T,time,zoo:engine(document.querySelector('canvas'),{mode:'${mode}',motion:false,fixed:true})}
+import {setForeground} from './optics.js'
+window.fixture={T,time,setForeground,zoo:engine(document.querySelector('canvas'),{mode:'${mode}',motion:false,fixed:true})}
 </script>`
 async function measure([id, zone, images]) {
-  const { T, time, zoo } = window.fixture
+  const { T, time, zoo, setForeground } = window.fixture
   const { renderer, camera } = zoo.stage
   const scene = new T.Scene()
   const key = new T.DirectionalLight(0xfffaf0, 2.4)
@@ -120,6 +121,8 @@ async function measure([id, zone, images]) {
         throw Error('Non-finite transform ' + id + ' / ' + o.name)
     })
     for (const rig of skeletons) rig.update()
+    // The close-up trims scenery with a plane in park coordinates. The next draw restores it.
+    setForeground(cam)
     renderer.render(scene, cam)
     ctx.drawImage(renderer.domElement, 0, 0, sample.width, sample.height)
     parent.add(pivot)

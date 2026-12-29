@@ -26,7 +26,7 @@ const types = {
   '.txt': 'text/plain; charset=utf-8',
 }
 
-createServer(async (req, res) => {
+const server = createServer(async (req, res) => {
   try {
     const path = decodeURIComponent(new URL(req.url, 'http://localhost/').pathname)
     const file = resolve(root, '.' + (path === '/' ? '/index.html' : path))
@@ -42,4 +42,10 @@ createServer(async (req, res) => {
     res.writeHead(404, { 'Content-Type': 'text/plain' })
     res.end('Not found')
   }
-}).listen(port, host, () => console.log('Wild Isle Zoo · http://' + host + ':' + port + '/'))
+})
+server.on('error', (e) => {
+  if (e.code !== 'EADDRINUSE') throw e
+  console.error('Port ' + port + ' is in use. Try: npm start -- --port ' + (port + 1))
+  process.exit(1)
+})
+server.listen(port, host, () => console.log('Wild Isle Zoo · http://' + host + ':' + port + '/'))

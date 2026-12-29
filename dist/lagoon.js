@@ -1,37 +1,9 @@
 import { plazas } from './commons.js'
 import * as T from './three.module.min.js'
-import {
-  v,
-  PI,
-  TAU,
-  DEG,
-  turn,
-  radius,
-  half,
-  width,
-  point,
-  local,
-  cycle,
-  precinct,
-  group,
-  mesh,
-  lite,
-  rng,
-  clamp,
-  matrix,
-  instances,
-  Build,
-  surface,
-  unlit,
-  shade,
-  colorMap,
-  geometry,
-  time,
-} from './space.js'
-import { areas } from './plan.js'
+import { v, PI, TAU, turn, group, mesh, matrix, Build, surface, unlit, shade, geometry } from './space.js'
 import { finishes, panel, bench } from './promenade.js'
 import { backdrop } from './valley.js'
-import { isSea, isGallery, HUB, hamlets, projection, posts, frames } from './delta.js'
+import { hamlets, projection, posts } from './delta.js'
 export const pavilionRadius = 16.85
 export const hubName = ['湖心导览亭', 'Lake Pavilion', '湖の案内所']
 const round = new T.CylinderGeometry(1, 1, 1, 96)

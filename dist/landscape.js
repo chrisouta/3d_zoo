@@ -1,4 +1,4 @@
-import { frames, lane, projection } from './delta.js'
+import { frames, projection } from './delta.js'
 import { altitude } from './basin.js'
 import { woods } from './arboretum.js'
 import { ranges } from './ranges.js'
@@ -10,19 +10,12 @@ import {
   mix,
   clamp,
   smooth,
-  v,
-  noise,
   fb,
   rng,
   geometry,
   mesh,
   texture,
   colorMap,
-  group,
-  shade,
-  half,
-  radius,
-  turn,
   lite,
   time,
   night,
@@ -279,6 +272,12 @@ function landMat(label) {
   if (hillsCache[label]) return hillsCache[label]
   const ice = label === 'snow',
     dry = label === 'dry'
+  // The source photographs show autumn litter. Regrade them as living turf.
+  const turf = `
+   float leaf=dot(topsoil,vec3(.2126,.7152,.0722)),chip=dot(stones,vec3(.2126,.7152,.0722));
+   topsoil=mix(topsoil,leaf*vec3(.66,1.12,.36),.8);
+   stones=mix(stones,chip*vec3(1.06,1.,.66),.62);
+  `
   let tex = colorMap(ice ? 'snow_02.jpg' : dry ? 'sparse_grass.jpg' : 'leafgrass')
   const path = ice ? 'rock_path.jpg' : dry ? 'sand_02.jpg' : 'aerial_grass_rock.jpg'
   const dust = colorMap(path),
@@ -301,6 +300,7 @@ function landMat(label) {
    vec3 bank=texture2D(silt,vMapUv*1.3).rgb;
    vec3 wide=texture2D(map,vMapUv*.247).rgb;
    topsoil*=.75+wide*.78;
+   ${ice || dry ? '' : turf}
    float erosion=smoothstep(.18,.91,vField.x+stones.g*.27-topsoil.b*.15);
    diffuseColor.rgb*=mix(mix(topsoil,stones,erosion),bank,vField.y);
   `,

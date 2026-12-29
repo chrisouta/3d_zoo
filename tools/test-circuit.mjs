@@ -1,4 +1,4 @@
-import { HUB, circuit, frames, paths, pointOn, publicId, junctions, links, bridges } from '../dist/delta.js'
+import { HUB, circuit, frames, paths, pointOn, publicId, junctions, links } from '../dist/delta.js'
 // Exercise actual keyboard movement on either side of each transition.
 // Also check that ambience stays silent until enabled, and suspends when muted.
 import assert from 'node:assert/strict'

@@ -2,7 +2,7 @@ import { mmRelief, cornea, amend, bisect } from './mini-surface.js'
 import { setae } from './mini-setae.js'
 import { event, timing } from './mini-joints.js'
 import * as T from './three.module.min.js'
-import { sides, PI, TAU } from './form.js'
+import { sides } from './form.js'
 
 function wingMap(F, underside) {
   const { texture, grain, oval, r } = F

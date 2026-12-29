@@ -1,6 +1,6 @@
 import * as T from './three.module.min.js'
 import { cuticle } from './leaf.js'
-import { rng, mesh, geometry, Build, PI, TAU, v, mix, clamp, surface, wind, time } from './space.js'
+import { rng, mesh, geometry, Build, PI, TAU, v, surface, wind, time } from './space.js'
 
 // A humid layer under the upper canopy. Each leaf grows from its own midrib.
 // The same surface pattern is also visible through the observation lens in the gallery.

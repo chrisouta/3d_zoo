@@ -1,23 +1,7 @@
 import { loft } from './pelt.js'
 import { walrusMotion } from './forest-motion.js'
 import * as T from './three.module.min.js'
-import {
-  v,
-  group,
-  mesh,
-  rng,
-  lite,
-  PI,
-  TAU,
-  clamp,
-  mix,
-  noise,
-  fb,
-  smooth,
-  geometry,
-  shade,
-  time,
-} from './space.js'
+import { v, group, mesh, rng, lite, PI, TAU, clamp, noise, fb, smooth, geometry, shade } from './space.js'
 import { Anatomy } from './anatomy.js'
 // Longitudinal sections along the spine. Each entry gives Z, Y, lateral and
 // dorsoventral radii, then the angle of the cross-section in the sagittal plane.

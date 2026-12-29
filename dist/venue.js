@@ -6,28 +6,12 @@ import { HUB, isSea, isGallery } from './delta.js'
 import { distances } from './navigation.js'
 import { observer } from './screening.js'
 import { releaseModels } from './specimen.js'
-import * as T from './three.module.min.js'
-import {
-  precinct,
-  deferHidden,
-  group,
-  point,
-  local,
-  PI,
-  turn,
-  clamp,
-  cycle,
-  v,
-  half,
-  radius,
-  waitImages,
-  lite,
-} from './space.js'
+import { precinct, deferHidden, group, local, v, waitImages, lite } from './space.js'
 import { promenade } from './promenade.js'
 import { areas } from './plan.js'
 import { stops, byId } from './collection.js'
-import { pavilionRadius } from './lagoon.js'
 import { populateLand } from './range-build.js'
+import { trimForeground } from './optics.js'
 async function build(block) {
   let { i, root } = block
   const list = stops[i]
@@ -41,6 +25,7 @@ async function build(block) {
         if (m.isMesh) m.userData.link = 'den/' + block.portal.id
       })
     await populateLand(block, i)
+    trimForeground(root)
   } else if (room === 'glass') {
     const { buildHall } = await import('./vitrines.js')
     await buildHall(block, i)

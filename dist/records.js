@@ -3,7 +3,7 @@ import { profiles } from './profiles/sizes.js'
 import { byId, exhibits, measure } from './collection.js'
 import { orderedAreas as areas } from './plan.js'
 import { locales, terms } from './words.js'
-import { I, escapeText as safe, link } from './ui.js'
+import { escapeText as safe, link } from './ui.js'
 const ref = {
   adult: { size: 1.7, w: 0.53, h: 1.7, name: ['成人身高', 'Adult height', '成人の身長'] },
   card: { size: 0.0856, w: 0.0856, h: 0.05398, name: ['标准卡片宽', 'Card width', 'カードの幅'] },
@@ -191,7 +191,7 @@ function compare(id, l, target) {
           '</b><small>' +
           (a.unit || '') +
           ' ' +
-          measure(a.size) +
+          measure(a.size).replace(' ', '\u00a0') +
           '</small></div>',
       )
       .join('<span>' + ratio + '</span>')

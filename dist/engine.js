@@ -11,21 +11,16 @@ import {
   isLand,
   lane,
   projection as nearestPath,
-  paths,
 } from './delta.js'
 import { route } from './navigation.js'
 import * as T from './three.module.min.js'
 import {
   DEG,
   PI,
-  turn,
   v,
-  cycle,
   point,
   angleDiff,
   local,
-  half,
-  radius,
   clamp,
   smooth,
   mix,
@@ -41,7 +36,7 @@ import { areas } from './plan.js'
 import { byId, stops } from './collection.js'
 import { areasManager, onPath } from './venue.js'
 import { park } from './lagoon.js'
-import { optics } from './optics.js'
+import { optics, setForeground } from './optics.js'
 import { createStage } from './light.js'
 import { setLanguage } from './promenade.js'
 const frame = () => new Promise((resolve) => requestAnimationFrame(resolve))
@@ -110,7 +105,8 @@ export function engine(canvas, opts = {}) {
     dolly = 1,
     tip = 0,
     metre = 0
-  let insideGlass = true
+  let insideGlass = true,
+    trim = 0
   canvas.addEventListener('webglcontextlost', (e) => {
     e.preventDefault()
     freeze = true
@@ -343,7 +339,8 @@ export function engine(canvas, opts = {}) {
       angle = -1.04
     }
     if (target.id === 'manta') {
-      tilt = 0.823
+      // From below, the pale belly stands out against the lit surface.
+      tilt = -0.36
       tip = 0
       angle = -0.09
     }
@@ -561,10 +558,19 @@ export function engine(canvas, opts = {}) {
       target.y + dist * Math.sin(tilt),
       target.z + horizontalDistance * Math.cos(yaw),
     )
-    if (!opt.sea && !opt.micro) camera.position.y = Math.max(plots[zone].y - 0.468, camera.position.y)
+    if (!opt.sea && !opt.micro) {
+      // Stay above the waterline and the relief, including the bank in front.
+      const at = local(zone, camera.position)
+      const level = zones.get(zone)?.surfaceHeight?.(at.x, at.z) ?? -Infinity
+      const clear = Math.min(0.24, dist * 0.09)
+      camera.position.y = plots[zone].y + Math.max(-0.468, level + clear, at.y)
+    }
     camera.lookAt(target)
     camera.fov = clamp(field, 24, 112)
-    camera.near = Math.max(0.00003, dist * 0.0044, Math.min(dist * 0.49, dist - 0.599 * s.length()))
+    const gap = Math.min(dist * 0.49, dist - 0.599 * s.length())
+    const land = areas[zone].room === 'land'
+    camera.near = land ? Math.max(0.02, dist * 0.012) : Math.max(0.00003, dist * 0.0044, gap)
+    trim = land ? gap : 0
     camera.far = areas[zone].room === 'land' ? 513 : dist < 0.1 ? 8 : dist < 0.5 ? 19 : dist < 2 ? 67 : 424
     return dist
   }
@@ -608,6 +614,7 @@ export function engine(canvas, opts = {}) {
   function projection(dt) {
     let focus = 0
     insideGlass = true
+    trim = 0
     if (lock) focus = focusCamera(dt)
     else walkCamera()
     if (tween) {
@@ -623,12 +630,13 @@ export function engine(canvas, opts = {}) {
         else {
           camera.near = Math.min(0.027, camera.near)
           camera.far = 488
-          focus = 0
+          focus = trim = 0
         }
       }
     }
     camera.updateProjectionMatrix()
     camera.updateMatrixWorld(true)
+    setForeground(camera, trim)
     camera.getWorldDirection(direction)
     worldYaw = Math.atan2(direction.x, -direction.z)
     return focus
@@ -1101,7 +1109,6 @@ export function engine(canvas, opts = {}) {
       base.show(i, [], pos, null, true)
       stage.illuminate(v(sky.x, 0, sky.z), HUB, 'sky', 0)
       paint({ post: false })
-      stage.stats = { ...renderer.info.render }
       opts.tick?.(dt, [])
       dirty = false
       return

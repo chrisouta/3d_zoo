@@ -3,14 +3,14 @@ import { dens, counters, counterSite, localCounter, features, linkTitle, items }
 import { places } from './facilities.js'
 import { burrowUI } from './burrow-ui.js'
 import { mark } from './atlas.js'
-import { HUB, hamlets, publicId, fromId, circuit, code, districtOf, frames as plots } from './delta.js'
+import { HUB, hamlets, publicId, fromId, circuit, code, districtOf } from './delta.js'
 import { soundscape } from './soundscape.js'
-import { voices, choices, locales, terms } from './words.js'
-import { byId, exhibits, measure, routes, featured, routeNames } from './collection.js'
+import { voices, locales, terms } from './words.js'
+import { byId, measure, routes } from './collection.js'
 import { areas } from './plan.js'
-import { v, PI, DEG, point, local, turn, clamp, cycle, isMobile, mix, smooth } from './space.js'
+import { v, DEG, local, clamp, cycle, isMobile, mix, smooth } from './space.js'
 import { controls } from './controls.js'
-import { display, $, html, button, I, escapeText } from './ui.js'
+import { display, $, html, button, I } from './ui.js'
 import { engine } from './engine.js'
 import { stills } from './folio.js'
 
@@ -30,7 +30,18 @@ function write(k, value) {
     localStorage.setItem('isle2.' + k, JSON.stringify(value))
   } catch {}
 }
-const searchLanguage = locales.indexOf(query.get('lang'))
+// An explicit link wins, then the last choice made here, then the browser's preference.
+function preferredLanguage() {
+  const linked = locales.indexOf(query.get('lang'))
+  if (linked >= 0) return linked
+  const saved = read('language', null)
+  if (Number.isInteger(saved) && locales[saved]) return saved
+  for (const tag of navigator.languages || []) {
+    const l = locales.indexOf(tag.toLowerCase().split('-')[0])
+    if (l >= 0) return l
+  }
+  return 1
+}
 const recent = (key) => new Set(read(key, []).filter((id) => byId[id]))
 const ambience = soundscape()
 const s = {
@@ -40,7 +51,7 @@ const s = {
   placeTab: 'all',
   snack: null,
   bar: read('scaleBar', true),
-  lang: searchLanguage >= 0 ? searchLanguage : clamp(read('language', 0), 0, 2),
+  lang: preferredLanguage(),
   zone: 0,
   id: null,
   zoo: null,

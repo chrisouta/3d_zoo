@@ -1,5 +1,5 @@
-import { byId, exhibits, measure } from './collection.js'
-import { point, turn, clamp } from './space.js'
+import { byId } from './collection.js'
+import { point, clamp } from './space.js'
 export function stills(opts) {
   const canvas = document.querySelector('#arrival'),
     world = document.querySelector('#world')

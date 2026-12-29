@@ -1,5 +1,5 @@
 import * as T from './three.module.min.js'
-import { v, TAU, PI, rng, geometry, matrix, instances, lite, smooth, mix, mesh } from './space.js'
+import { v, TAU, rng, geometry, matrix, instances, lite, mix } from './space.js'
 import { Anatomy } from './anatomy.js'
 import { underwater } from './caustic.js'
 

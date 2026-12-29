@@ -1,5 +1,5 @@
 import * as T from './three.module.min.js'
-import { group, mesh, geometry, PI, v, TAU, DEG, Build, lite, rng, time, night } from './space.js'
+import { mesh, geometry, PI, lite, rng, time, night } from './space.js'
 // Analytic sunlight on the floor, caustic drift on the animals and haze in the water.
 export const caustics = `
  float ripple(vec2 p,float n){
@@ -71,7 +71,7 @@ export function underwater(mat, fresh = false, strength = 1, scale = 1, animal =
 }
 export function waterBox(root, { w, h, d, fresh, deep, floor, back, small }) {
   let high = fresh ? 0x4a9881 : deep ? 0x039ed7 : 0x0cbccc,
-    low = fresh ? 0x052b23 : deep ? 0x01071a : 0x032139
+    low = fresh ? 0x052b23 : deep ? 0x052a47 : 0x07324c
   // The colour field is a function of the viewing ray. It stays continuous
   // across the tank corners and when the observer dives with a specimen.
   const m = new T.ShaderMaterial({
@@ -92,14 +92,17 @@ export function waterBox(root, { w, h, d, fresh, deep, floor, back, small }) {
    uniform float t,night,kind,height,depth; uniform vec3 top,bottom;
    varying vec3 positionW;
    float hash(float p){return fract(sin(p*753.43)*7411.73);}
-   float val(float p){float i=floor(p),k=fract(p);return mix(hash(i),hash(i+1.),smoothstep(0.,1.,k));}
+   // Noise around the horizon repeats after n cells, so the bands close without a seam.
+   float val(float p,float n){float i=floor(p),k=fract(p);return mix(hash(mod(i,n)),hash(mod(i+1.,n)),smoothstep(0.,1.,k));}
    void main(){
     vec3 ray=normalize(positionW-cameraPosition);
     float sky=smoothstep(-.62,.74,ray.y);
     float layer=clamp((height-cameraPosition.y)/depth,0.,1.);
     float open=step(1.5,kind);
-    float x=dot(ray.xz,vec2(5.9,7.62))*(.95+ray.y*.16)+.71*ray.y;
-    float r=val(x+t*.021)*.44+val(x*3.63-t*.049)*.32+val(x*9.27+t*.167)*.16+val(x*35.4+t*.41)*.08;
+    float turn=atan(ray.z,ray.x)/6.2831853+.5,lean=.71*ray.y;
+    float r=val(turn*48.+lean+t*.021,48.)*.44+val(turn*174.+lean*3.6-t*.049,174.)*.32
+      +val(turn*445.+lean*9.3+t*.167,445.)*.16+val(turn*1700.+lean*35.+t*.41,1700.)*.08;
+    r=mix(r,.5,smoothstep(.72,.96,abs(ray.y)));
     float glow=smoothstep(.3,.8,r)*pow(sky,1.53);
     float horizon=smoothstep(-.52,.2,ray.y);
     vec3 beam=mix(vec3(.071,.32,.39),vec3(.09,.4,.27),float(kind==1.));

@@ -7,7 +7,6 @@ import {
   mesh,
   matrix,
   lite,
-  group,
   PI,
   TAU,
   time,
@@ -15,12 +14,10 @@ import {
   smooth,
   instances,
   texture,
-  shade,
   geometry,
   rng,
   clamp,
   fb,
-  mix,
 } from './space.js'
 
 const objects = {},
@@ -223,7 +220,7 @@ function grassGeometry(seeds, random) {
       )
       ix.push(s, s + 1, s + 2, s + 1, s + 3, s + 2, s + 2, s + 3, s + 4)
       for (let m = 0; m < 5; m++) {
-        let g = dark * (m < 2 ? 0.32 : m === 4 ? 1.23 : 0.89)
+        let g = dark * (m < 2 ? 0.62 : m === 4 ? 1.36 : 1.04)
         c.push(col.r * g, col.g * g, col.b * g)
         n.push(0.4 * u, 0.93, 0.4 * t)
       }
@@ -311,8 +308,8 @@ function grassStand() {
       ',' +
       Math.floor(l * shade * 210 * t) +
       ')'
-    grad.addColorStop(0, rgb(0.31))
-    grad.addColorStop(0.29, rgb(0.66))
+    grad.addColorStop(0, rgb(0.58))
+    grad.addColorStop(0.29, rgb(0.8))
     grad.addColorStop(0.81, rgb(0.98))
     grad.addColorStop(1, rgb(1.18))
     c.fillStyle = grad
@@ -379,7 +376,7 @@ export function thatch(root, ground, i, clear) {
   const { mat, g } = grassStand()
   let arr = []
   const hay = new T.Color(dry ? 0xefd193 : 0x9caf45),
-    green = new T.Color(dry ? 0x808343 : 0x4f7926)
+    green = new T.Color(dry ? 0x808343 : 0x6c8f3e)
   for (let j = 0; j < (lite ? 3600 : 9630); j++) {
     let x = r(-37, 37),
       z = -r(3.6, 34),

@@ -1,27 +1,8 @@
 import { flyingRoute, landRoute } from './locomotion.js'
 import { localHabitat } from './ecology.js'
 import * as T from './three.module.min.js'
-import {
-  TAU,
-  PI,
-  DEG,
-  v,
-  shade,
-  lite,
-  group,
-  Build,
-  rng,
-  surface,
-  instances,
-  matrix,
-  geometry,
-  clamp,
-  mesh,
-  colorMap,
-  smooth,
-  mix,
-} from './space.js'
-import { outdoor, landForm } from './landscape.js'
+import { TAU, PI, DEG, v, lite, group, Build, rng, surface, matrix } from './space.js'
+import { outdoor } from './landscape.js'
 import { Nursery } from './garden.js'
 import { animal } from './specimen.js'
 import { finishes } from './promenade.js'
@@ -333,6 +314,7 @@ export function populateLand(block, i) {
   const { root, locate, onFrame } = block
   const land = outdoor(root, i, true)
   const { ground } = land
+  block.surfaceHeight = land.surfaceHeight
   let jobs = [land.ready, habitatDecor(root, i, ground)]
   if (i >= 12) jobs.push(localHabitat(root, i, ground))
   if (i === 3)

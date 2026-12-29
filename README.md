@@ -41,6 +41,7 @@ Select an animal or its sign to open a close-up with a reference photograph, mea
 | **M** | Park map | **V** | Aerial view |
 | **C** | Field guide | **T** | Guided tours |
 | **U** | Facilities | **L** | Toggle labels |
+| **[** **]** | Previous / next habitat | **J** **K** | Previous / next animal |
 | **/** | All controls | **Esc** | Go back |
 
 ### How scale works

@@ -1,19 +1,5 @@
 import * as T from './three.module.min.js'
-import {
-  TAU,
-  PI,
-  matrix,
-  group,
-  Build,
-  mesh,
-  surface,
-  lite,
-  rng,
-  v,
-  geometry,
-  colorMap,
-  instances,
-} from './space.js'
+import { TAU, PI, group, Build, mesh, surface, rng, v, colorMap } from './space.js'
 import { Nursery } from './garden.js'
 const shellG = new T.CylinderGeometry(1, 1, 1, 48, 6, true)
 shellG.userData.shared = true

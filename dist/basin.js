@@ -1,6 +1,6 @@
 // The watershed is shared by the terrain meshes, paths and planting plan.
-import { smooth, mix, fb, rng } from './space.js'
-import { HUB, junctions, sampleCurve, frames, projection, isLand, isGallery, isSea, paths } from './delta.js'
+import { smooth, mix, fb } from './space.js'
+import { HUB, junctions, sampleCurve, frames, projection, isGallery } from './delta.js'
 // The headstream splits below the upland lake and flows out through the estuary.
 export const channels = [
   [

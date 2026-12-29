@@ -1,4 +1,4 @@
-import { clamp, DEG, isMobile } from './space.js'
+import { clamp } from './space.js'
 export function controls(zoo, actions) {
   const world = document.querySelector('#world'),
     stick = document.querySelector('#stick')

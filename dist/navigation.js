@@ -1,20 +1,16 @@
 import { avoidCounter } from './stops.js'
-import { v, clamp, mix } from './space.js'
+import { v, mix } from './space.js'
 import {
   deckLevel,
   frames,
   posts,
   links,
-  segments,
   paths,
   HUB,
   junctions,
   projection,
-  atSegment,
   lane,
   isGallery,
-  pointOn,
-  code,
 } from './delta.js'
 const nodes = [],
   indices = new Map()

@@ -3,15 +3,11 @@ import { roofscape } from './roofscape.js'
 // The river and the cover of each hillside are sampled in world space.
 import * as T from './three.module.min.js'
 import {
-  PI,
   TAU,
-  v,
   texture,
   group,
   geometry,
   mesh,
-  surface,
-  Build,
   fb,
   rng,
   mix,
@@ -19,13 +15,11 @@ import {
   clamp,
   matrix,
   instances,
-  shade,
   colorMap,
   lite,
-  night,
 } from './space.js'
-import { frames, paths, links, projection, isGallery, isSea, HUB, districtOf } from './delta.js'
-import { bank, altitude, region, blockAt, channels } from './basin.js'
+import { links, projection, HUB } from './delta.js'
+import { bank, altitude, region, blockAt } from './basin.js'
 import { woods } from './arboretum.js'
 import { ripple } from './landscape.js'
 import { Nursery } from './garden.js'

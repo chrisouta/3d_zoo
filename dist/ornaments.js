@@ -1,6 +1,5 @@
 // Display hair, palmated antlers and muzzle details use the same local
 // frame and pivots as the animal's underlying rest-pose skeleton.
-import * as T from './three.module.min.js'
 import { v, group, mesh, lite, mix, smooth as s, noise, rng } from './space.js'
 import { hue, loft, paint, velvet } from './pelt.js'
 import { Anatomy } from './anatomy.js'

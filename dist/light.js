@@ -1,7 +1,8 @@
 import { local } from './space.js'
 import { bearings } from './delta.js'
 import * as T from './three.module.min.js'
-import { time, wind, night, v, texture, lite, mix, clamp, smooth, turn } from './space.js'
+import { toneMapping } from './tone.js'
+import { time, night, v, texture, lite } from './space.js'
 export function createStage(canvas, soft = false) {
   const renderer = new T.WebGLRenderer({
     canvas,
@@ -15,8 +16,9 @@ export function createStage(canvas, soft = false) {
   renderer.shadowMap.enabled = !soft || !lite
   renderer.shadowMap.type = T.PCFSoftShadowMap
   renderer.shadowMap.autoUpdate = false
-  renderer.toneMapping = T.NeutralToneMapping
+  renderer.toneMapping = toneMapping
   renderer.toneMappingExposure = 1.03
+  renderer.localClippingEnabled = true
   renderer.setPixelRatio(Math.min(lite ? 1.24 : 1.72, devicePixelRatio))
   renderer.setSize(innerWidth, innerHeight, false)
   const e = texture('materials/sky.webp', { clamped: true })

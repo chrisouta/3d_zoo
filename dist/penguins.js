@@ -1,7 +1,7 @@
 // Upright body stations are in units of standing height. The flippers are
 // separate surfaces, free to sweep past the flank without stretching it.
 import * as T from './three.module.min.js'
-import { group, mesh, v, shade, lite, noise, smooth as s, mix, rng } from './space.js'
+import { group, mesh, v, shade, lite, noise, smooth as s, rng } from './space.js'
 import { bird } from './plumage.js'
 import { Anatomy } from './anatomy.js'
 import { loft, hue, paint, velvet } from './pelt.js'

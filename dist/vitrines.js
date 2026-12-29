@@ -1,32 +1,11 @@
 import { ripple } from './landscape.js'
 import * as T from './three.module.min.js'
-import {
-  geometry,
-  colorMap,
-  PI,
-  TAU,
-  DEG,
-  half,
-  width,
-  v,
-  group,
-  mesh,
-  shade,
-  lite,
-  matrix,
-  instances,
-  rng,
-  Build,
-  surface,
-  unlit,
-  shadowMap,
-} from './space.js'
-import { finishes, gate, decking, panel, plaque, bench } from './promenade.js'
+import { PI, TAU, v, group, mesh, shade, lite, matrix, rng, Build, surface, shadowMap } from './space.js'
+import { finishes, panel, plaque, bench } from './promenade.js'
 import { specimenCase } from './terrarium.js'
 import { cases } from './cases.js'
 import { catalog } from './catalog.js'
 import { Nursery } from './garden.js'
-import { areas } from './plan.js'
 export function pool(root, mat, x, y, z, w, h, rx = -PI / 2, yaw = 0) {
   const m = mesh(root, new T.PlaneGeometry(w, h), mat, x, y, z, false, false)
   m.rotation.order = 'YXZ'

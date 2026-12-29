@@ -1,5 +1,5 @@
 import * as T from './three.module.min.js'
-import { v, group, mesh, rng, PI, TAU, smooth, clamp, mix, lite, geometry } from './space.js'
+import { v, mesh, PI, TAU, mix, geometry } from './space.js'
 const up = v(0, 1),
   front = v(0, 0, 1)
 const sphere = new T.SphereGeometry(1, 28, 18)

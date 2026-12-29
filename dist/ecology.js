@@ -1,21 +1,6 @@
 // Vegetation and geology used at individual outdoor stops.
 import * as T from './three.module.min.js'
-import {
-  v,
-  TAU,
-  PI,
-  rng,
-  fb,
-  geometry,
-  mix,
-  surface,
-  mesh,
-  Build,
-  matrix,
-  lite,
-  colorMap,
-  time,
-} from './space.js'
+import { v, TAU, PI, rng, fb, geometry, surface, mesh, Build, lite, time } from './space.js'
 import { frames, projection } from './delta.js'
 import { ranges } from './ranges.js'
 import { Nursery } from './garden.js'
@@ -127,7 +112,7 @@ function sandstone(root, x, y, z, w, d, h, r) {
     c = []
   const n = 28,
     m = 23
-  const rock = surface('sandstone', 0xfbb382, 3.211, 0.952, 0, 0.487).clone()
+  const rock = surface('sandstone', 0xffd0a6, 3.211, 0.952, 0, 0.487).clone()
   rock.vertexColors = true
   for (let j = 0; j <= m; j++) {
     const t = j / m,
@@ -155,7 +140,7 @@ function sandstone(root, x, y, z, w, d, h, r) {
       if (k && j) ix.push(idx - n - 2, idx - n - 1, idx, idx - n - 2, idx, idx - 1)
     }
   }
-  const shelf = mesh(root, geometry({ p, u, ix, c }), rock, 0, 0, 0, true, true)
+  mesh(root, geometry({ p, u, ix, c }), rock, 0, 0, 0, true, true)
 }
 function reeds(root, b, ground, r, leaf) {
   const stem = surface(null, 0x808438),

@@ -1,27 +1,7 @@
 import { migration } from './interpretation.js'
 import * as T from './three.module.min.js'
-import {
-  PI,
-  TAU,
-  DEG,
-  half,
-  group,
-  deferHidden,
-  v,
-  mesh,
-  geometry,
-  rng,
-  time,
-  Build,
-  surface,
-  unlit,
-  shade,
-  night,
-  lite,
-  matrix,
-  instances,
-} from './space.js'
-import { finishes, gate, decking, panel, plaque, bench } from './promenade.js'
+import { PI, group, deferHidden, v, mesh, geometry, time, Build, surface, unlit, shade } from './space.js'
+import { finishes, plaque, bench } from './promenade.js'
 import { waters } from './waters.js'
 import { pool, wash, exhibitPane } from './vitrines.js'
 import { bottom } from './reef.js'

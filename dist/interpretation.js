@@ -1,5 +1,4 @@
-import * as T from './three.module.min.js'
-import { PI, TAU, v, mesh, group, surface, unlit, shade, Build, lite, rng, matrix } from './space.js'
+import { PI, TAU, v, surface, lite, rng } from './space.js'
 import { panel, finishes } from './promenade.js'
 import { catalog } from './catalog.js'
 const mouth = ['河湾', 'River bends', '川のよどみ']

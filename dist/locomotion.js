@@ -1,4 +1,4 @@
-import { TAU, smooth, clamp, mix } from './space.js'
+import { TAU, clamp } from './space.js'
 const { sin, cos, hypot, sqrt, atan2, atan } = Math
 
 // Integrate arc length once. Sampling an ellipse at constant angle makes

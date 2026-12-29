@@ -318,7 +318,14 @@ async function books() {
     await p.waitForFunction(() => window.outline)
     const info = await p.evaluate(async () => {
       await document.fonts.ready
-      await Promise.all([...document.images].map((img) => img.decode()))
+      // Print pages hold hundreds of photographs. Decode each file once, a few
+      // at a time. Chromium rejects valid images when all of them decode together.
+      const files = [...new Map([...document.images].map((img) => [img.currentSrc || img.src, img])).values()]
+      await Promise.all(
+        Array.from({ length: 4 }, async () => {
+          while (files.length) await files.pop().decode()
+        }),
+      )
       const pages = [...document.querySelectorAll('section')]
       const entries = [...document.querySelectorAll('article.entry')]
       const links = [...document.links].filter((a) => /^#(zone|animal|tour)\//.test(a.hash))

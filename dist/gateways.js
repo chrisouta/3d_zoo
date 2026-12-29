@@ -1,4 +1,4 @@
-import { PI, TAU, Build, group, surface, v, mix, matrix, geometry, mesh } from './space.js'
+import { PI, Build, group, surface, v, geometry, mesh } from './space.js'
 import { finishes, panel } from './promenade.js'
 import { hamlets, HUB, deckLevel, pointOn } from './delta.js'
 

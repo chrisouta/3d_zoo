@@ -1,5 +1,5 @@
 import * as T from './three.module.min.js'
-import { geometry, rng, mesh, v, lite, TAU, time, night, group, shade, PI, shadowMap } from './space.js'
+import { geometry, rng, mesh, lite, TAU, time, night, group } from './space.js'
 import { Nursery } from './garden.js'
 
 // Thin threads of water accelerate over a mossy lip. The impact zone and

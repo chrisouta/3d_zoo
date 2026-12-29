@@ -1,6 +1,6 @@
 import { posts } from './delta.js'
 import * as T from './three.module.min.js'
-import { v, PI, TAU, turn, group, shade, matrix, mesh, surface, geometry, Build, rng, lite } from './space.js'
+import { v, PI, TAU, turn, group, shade, matrix, mesh, surface, geometry, Build, rng } from './space.js'
 import { panel, finishes } from './promenade.js'
 import { Nursery } from './garden.js'
 

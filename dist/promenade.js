@@ -1,30 +1,8 @@
-import { frames, lane, code, projection, spurs } from './delta.js'
+import { frames, lane, code, spurs } from './delta.js'
 import * as T from './three.module.min.js'
 import { areas } from './plan.js'
 import { catalog } from './catalog.js'
-import {
-  PI,
-  TAU,
-  DEG,
-  v,
-  rng,
-  night,
-  group,
-  mesh,
-  matrix,
-  geometry,
-  shade,
-  Build,
-  unlit,
-  surface,
-  instances,
-  width,
-  half,
-  radius,
-  turn,
-  lite,
-  cycle,
-} from './space.js'
+import { PI, v, rng, group, mesh, Build, unlit, surface, width, half, lite } from './space.js'
 export const finishes = () => {
   const iron = surface('bronze', 0x4e5354, 1.4, 0.47, 0.51, 0.24),
     black = surface(null, 0x242921, 1, 0.59, 0.34)
